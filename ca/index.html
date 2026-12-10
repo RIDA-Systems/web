@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="ca"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIDA Technology · Que la feina surti bé, sempre</title>
+<meta name="description" content="Sistemes per a negocis amb més feina que mans: sensors, autocontrol APPCC i avisos per WhatsApp. Perquè surti bé, sense errors. Parles amb enginyers.">
+<link rel="canonical" href="https://ridasystems.com/ca/">
+<meta name="theme-color" content="#0F3D52">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:url" content="https://ridasystems.com/ca/">
+<meta property="og:site_name" content="RIDA Technology">
+<meta property="og:title" content="RIDA Technology · Que la feina surti bé, sempre">
+<meta property="og:description" content="El teu negoci funciona. Però hi ha coses que encara depenen que algú se’n recordi. Nosaltres fem que no depenguin de ningú.">
+<meta property="og:image" content="https://ridasystems.com/img/og-rida.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RIDA Technology">
+<meta name="twitter:description" content="Sistemes per a negocis que tenen més feina que mans. Sense errors, sense malentesos.">
+<meta name="twitter:image" content="https://ridasystems.com/img/og-rida.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/img/f01e8be6.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/4a37a178.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/4dd5018d.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/1d92d362.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/d214ff77.png">
+<link rel="alternate" hreflang="es" href="https://ridasystems.com/">
+<link rel="alternate" hreflang="ca" href="https://ridasystems.com/ca/">
+<link rel="alternate" hreflang="x-default" href="https://ridasystems.com/">
+<style>@font-face{font-family:'Switzer';src:url("../assets/fonts/5783003f.woff2") format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("../assets/fonts/3b46ffa6.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("../assets/fonts/2f6420c3.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("../assets/fonts/bf56568c.woff2") format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("../assets/fonts/1aff464b.woff2") format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url("../assets/fonts/60f17268.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';src:url("../assets/fonts/d76dc419.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';src:url("../assets/fonts/a4d36840.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';src:url("../assets/fonts/0131763a.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';src:url("../assets/fonts/0f9d9ac8.woff2") format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';src:url("../assets/fonts/9c670d0d.woff2") format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<style>/* Orden de capas: la web primero; el cristal (../assets/cristal) encima, solo en sus piezas. «islas» es la
+   maquetación de lo que pone el cristal (Web-cristal/src/cristal/islas.css): va justo después de la web. */
+@layer properties, sitio, islas, theme, base, components, utilities;
+@layer sitio{
+/* RIDA Technology · ridasystems.com · estilos */
+:root{--petrol:#0F3D52;--deep:#0A2D3D;--soft:#1A5973;--mist:#D9E3E8;--peach:#E8A87C;--peach-deep:#C9774A;--peach-text:#A85F36;--pmist:#F7E5D5;--cream:#FAF7F2;--s50:#F2EEE5;--s100:#E5DFD3;--s300:#A8A091;--s500:#6E6759;--s700:#3D3933;--s900:#1A1816;--ok:#3B7A57;--err:#B0353D;--sans:'Switzer','Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--hair:1px solid rgba(15,61,82,.12);--w:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--s900);background:var(--cream);line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--petrol);text-decoration:none}
+a:hover{color:var(--peach-text)}
+:focus-visible{outline:2px solid var(--peach);outline-offset:3px;border-radius:4px}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.025em;color:var(--petrol);font-weight:700}
+p{margin:0}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.saltar{position:absolute;left:-999px;top:8px;z-index:100;background:var(--petrol);color:var(--cream);padding:10px 16px;border-radius:8px;font-weight:600}
+.saltar:focus{left:8px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach-text);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--peach);animation:led 2.6s ease-out infinite}
+@keyframes led{0%{box-shadow:0 0 0 0 rgba(232,168,124,.55)}70%{box-shadow:0 0 0 9px rgba(232,168,124,0)}100%{box-shadow:0 0 0 0 rgba(232,168,124,0)}}
+.marcas{display:inline-flex;flex-direction:column;gap:5px;vertical-align:middle}
+.marcas i{display:block;width:8px;height:8px;border-radius:50%;background:var(--peach)}
+.marcas i:last-child{background:none;border:1.5px solid var(--peach);width:8px;height:8px;box-sizing:border-box}
+.hueco{border:1.5px dashed var(--s300);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--s500);font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;padding:12px;background:var(--s50);line-height:1.5}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--peach);width:0;z-index:30}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.72);-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);border-bottom:var(--hair)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:block;color:var(--petrol)}
+.logo img{height:52px;width:auto;display:block}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;font-size:15.5px;font-weight:600;align-items:center}
+nav ul a{color:var(--s700);position:relative;padding:6px 0;white-space:nowrap}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--peach);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav ul a:hover::after{transform:scaleX(1)}
+nav ul .cta{background:var(--petrol);color:var(--cream);padding:10px 16px;border-radius:8px}
+nav ul .cta::after,nav ul a[data-glass-host]::after{display:none}
+nav ul .cta:hover{background:var(--soft);color:var(--cream)}
+.idioma{display:flex;gap:2px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;border:var(--hair);border-radius:6px;padding:2px}
+.idioma a{padding:4px 8px;border-radius:4px;color:var(--s500)}
+.idioma a::after{display:none}
+.idioma a[aria-current]{background:var(--petrol);color:var(--cream)}
+#menu{display:none;background:none;border:1px solid rgba(15,61,82,.2);border-radius:8px;width:46px;height:46px;padding:0;cursor:pointer;color:var(--petrol);place-items:center}
+#menu svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+#menu svg path{transition:transform .25s,opacity .2s;transform-origin:center}
+nav.abierto #menu .a{transform:translateY(6px) rotate(45deg)}nav.abierto #menu .b{opacity:0}nav.abierto #menu .c{transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1000px){nav .wrap{height:66px}.logo img{height:42px}#menu{display:grid}nav ul{position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;gap:0;background:var(--cream);border-bottom:var(--hair);padding:6px 28px 14px;font-size:17px;display:none;box-shadow:0 20px 40px -24px rgba(15,61,82,.35)}nav.abierto ul{display:flex}nav ul li{border-top:var(--hair)}nav ul a{display:block;padding:15px 0}nav ul a::after{display:none}nav ul .cta{margin-top:10px;text-align:center;padding:14px 16px}nav ul li.li-idioma{display:flex;justify-content:flex-start;padding:12px 0}.idioma a{padding:6px 12px}}
+/* hero */
+.hero{background:var(--petrol);color:var(--cream);padding:84px 0 70px;position:relative;overflow:hidden}
+.rejilla{position:absolute;inset:0;background-image:linear-gradient(rgba(250,247,242,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(250,247,242,.055) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(110% 80% at 70% 20%,#000 30%,transparent 78%);mask-image:radial-gradient(110% 80% at 70% 20%,#000 30%,transparent 78%);pointer-events:none}
+.barrido{position:absolute;inset:0;background:linear-gradient(100deg,transparent 42%,rgba(232,168,124,.09) 50%,transparent 58%);animation:barrido 9s linear infinite;pointer-events:none}
+@keyframes barrido{0%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .eyebrow{color:var(--peach)}
+.hero h1{color:var(--cream);font-size:clamp(38px,5vw,60px);margin-bottom:22px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--peach)}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);color:rgba(250,247,242,.84);margin-bottom:34px;text-wrap:pretty;max-width:34em}
+.acciones{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:8px;font-weight:700;font-size:17px;transition:transform .18s,background .18s,box-shadow .18s;border:0;cursor:pointer;font-family:var(--sans);line-height:1.2}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{transition:transform .22s;flex:none}
+.btn:hover svg{transform:translateX(4px)}
+.btn.peach{background:var(--peach);color:var(--deep)}
+.btn.peach:hover{background:#EDB48E;color:var(--deep);box-shadow:0 10px 26px -12px rgba(232,168,124,.8)}
+.btn.ghost{color:var(--cream);border:1px solid rgba(250,247,242,.32)}
+.btn.ghost:hover{border-color:var(--cream);color:var(--cream)}
+.btn.wa{background:#25D366;color:#0B3D22}
+.btn.wa:hover{background:#3BE07A;color:#0B3D22}
+.btn.wa:hover svg,.btn.tel:hover svg{transform:none}
+.btn.tel{background:rgba(250,247,242,.1);color:var(--cream);border:1px solid rgba(250,247,242,.3)}
+.btn.tel:hover{background:rgba(250,247,242,.16);color:var(--cream)}
+.hero .nota{margin-top:26px;font-size:15px;color:rgba(250,247,242,.62);display:flex;gap:10px;align-items:center}
+.hero .nota b{color:var(--cream);font-weight:600}
+@media(max-width:1020px){.hero .wrap{grid-template-columns:1fr;gap:44px}}
+.esquema{width:100%;height:auto;overflow:visible}
+.esquema .caja{fill:rgba(250,247,242,.045);stroke:rgba(250,247,242,.22)}
+.esquema .rot{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;fill:rgba(250,247,242,.5)}
+.esquema .tit{font-family:var(--sans);font-size:14px;font-weight:600;fill:var(--cream)}
+.esquema .dato{font-family:var(--mono);font-size:15px;fill:var(--peach)}
+.esquema .cable{fill:none;stroke:rgba(250,247,242,.3);stroke-width:1.4;stroke-dasharray:5 5;animation:flujo 1.4s linear infinite}
+@keyframes flujo{to{stroke-dashoffset:-20}}
+.esquema .viaja{fill:var(--peach)}
+.esquema .anillo{transform-origin:280px 210px;animation:gira 14s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.esquema .ping{transform-origin:160px 74px;animation:ping 3s ease-out infinite}
+.esquema .ping2{animation-delay:1s}
+@keyframes ping{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.parpa{animation:parpa 1.8s steps(1) infinite}
+@keyframes parpa{0%,55%{opacity:1}56%,100%{opacity:.25}}
+/* prueba social */
+.prueba{background:#fff;border-bottom:var(--hair);padding:40px 0}
+.prueba .wrap{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:40px;align-items:center}
+@media(max-width:960px){.prueba .wrap{grid-template-columns:1fr;gap:28px}}
+.logos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.logos .hueco{height:56px;font-size:10px;padding:6px}
+.cita-cli{border-left:2px solid var(--peach);padding-left:20px}
+.cita-cli p{font-size:18px;font-weight:500;color:var(--petrol);line-height:1.4;text-wrap:pretty}
+.cita-cli small{display:block;margin-top:8px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--s500)}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cifras div{text-align:center}
+.cifras b{display:block;font-family:var(--mono);font-weight:500;font-size:clamp(22px,2.4vw,30px);color:var(--petrol);letter-spacing:-.02em;line-height:1.1}
+.cifras span{font-size:12.5px;color:var(--s500);display:block;margin-top:4px;line-height:1.4}
+/* secciones */
+section{padding:100px 0}
+section h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:20px;text-wrap:balance}
+section h2 em{font-style:normal;color:var(--peach-deep)}
+.intro{font-size:18.5px;color:var(--s500);max-width:66ch;margin-bottom:50px;text-wrap:pretty}
+.intro b{color:var(--petrol);font-weight:600}
+/* ¿te suena? */
+.suena{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:960px){.suena{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.suena{grid-template-columns:1fr}}
+.caso{background:#fff;border:var(--hair);border-radius:14px;padding:26px 26px 24px;display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:16px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.caso:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(15,61,82,.45)}
+.caso .sector{position:absolute;top:18px;right:20px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--s500);background:var(--s50);padding:4px 8px;border-radius:4px}
+.caso .hoy{font-size:17.5px;font-weight:600;color:var(--s900);line-height:1.4;text-wrap:pretty;padding-right:70px}
+.caso .hoy small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--err);margin-bottom:8px;font-weight:500}
+.caso .fl{display:flex;align-items:center;gap:8px}
+.caso .fl svg{width:30px;height:16px;overflow:visible}
+.caso .fl svg path{stroke:var(--peach-deep);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .9s ease .2s}
+.caso.on .fl svg path{stroke-dashoffset:0}
+.caso .fl span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ok)}
+.caso .con{font-size:16px;color:var(--s700);line-height:1.5;text-wrap:pretty;border-top:var(--hair);padding-top:14px}
+.caso .con b{color:var(--petrol);font-weight:600}
+/* nosotros vemos */
+.vemos{background:#fff;border-top:var(--hair);border-bottom:var(--hair)}
+.vemos .dos{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.vemos .dos{grid-template-columns:1fr;gap:36px}}
+.vemos p.g{font-size:19px;color:var(--s700);text-wrap:pretty;margin-bottom:18px}
+.vemos p.g b{color:var(--petrol);font-weight:600}
+.pasos{position:relative;display:grid;gap:0}
+.paso{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:16px 0;position:relative}
+.paso .n{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--petrol);display:grid;place-items:center;font-family:var(--mono);font-size:13px;color:var(--petrol);background:#fff;position:relative;z-index:1;transition:background .4s,color .4s}
+.paso.on .n{background:var(--petrol);color:var(--cream)}
+.paso:not(:last-child)::before{content:"";position:absolute;left:21px;top:60px;bottom:-16px;width:1.5px;background:var(--s100)}
+.paso:not(:last-child)::after{content:"";position:absolute;left:21px;top:60px;height:0;width:1.5px;background:var(--peach);transition:height .6s ease .15s}
+.paso.on:not(:last-child)::after{height:calc(100% - 44px)}
+.paso b{display:block;color:var(--petrol);font-size:18px;margin-bottom:3px}
+.paso span{font-size:15.5px;color:var(--s500);text-wrap:pretty}
+.paso .q{display:inline-block;margin-top:8px;font-style:italic;color:var(--peach-text);font-size:15px}
+/* productos */
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:960px){.prods{grid-template-columns:1fr}}
+.prod{background:#fff;border:var(--hair);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:subgrid;grid-row:span 5;transition:transform .25s,box-shadow .25s,border-color .25s}
+.prod:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(15,61,82,.45);border-color:rgba(15,61,82,.22)}
+.visual{height:184px;background:var(--petrol);position:relative;overflow:hidden}
+.visual svg{position:absolute;inset:0;width:100%;height:100%}
+.prod .cuerpo{padding:24px 24px 26px;display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:12px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ok);display:flex;align-items:center;gap:7px}
+.tag.pronto{color:var(--peach-text)}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:led 2.4s ease-out infinite}
+.prod h3{font-size:22px}
+.prod h3.con-icono{display:flex;align-items:center;gap:12px}
+.prod h3.con-icono img{width:40px;height:40px;border-radius:22.37%;flex:none;box-shadow:0 6px 14px -8px rgba(10,45,61,.5)}
+.prod p{color:var(--s700);font-size:16px;flex:1;text-wrap:pretty}
+.para{font-size:14px;color:var(--s500);border-top:var(--hair);padding-top:13px}
+.para b{color:var(--petrol);font-weight:600}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+@media(max-width:700px){.galeria{grid-template-columns:1fr}}
+.galeria .hueco,.galeria img{aspect-ratio:4/3;width:100%;border-radius:12px;object-fit:cover;display:block}
+/* medida */
+.medida{margin-top:24px;background:var(--petrol);color:var(--cream);border-radius:14px;padding:40px 42px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;overflow:hidden}
+.medida .rejilla{background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 120% at 88% 50%,#000 10%,transparent 72%);mask-image:radial-gradient(70% 120% at 88% 50%,#000 10%,transparent 72%)}
+.medida>*{position:relative}
+.medida h3{color:var(--cream);font-size:clamp(23px,2.5vw,31px);margin-bottom:12px;text-wrap:balance}
+.medida h3 em{font-style:normal;color:var(--peach)}
+.medida p{color:rgba(250,247,242,.78);font-size:16.5px;text-wrap:pretty}
+.medida .idea{display:flex;flex-wrap:wrap;gap:9px}
+.medida .idea span{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(250,247,242,.8);border:1px solid rgba(250,247,242,.24);border-radius:999px;padding:7px 13px;animation:flota 6s ease-in-out infinite}
+.medida .idea span:nth-child(2n){animation-delay:.8s}.medida .idea span:nth-child(3n){animation-delay:1.6s}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.medida .idea span:hover{border-color:var(--peach);color:var(--peach)}
+@media(max-width:820px){.medida{grid-template-columns:1fr;gap:26px;padding:30px 26px}}
+/* compromisos */
+.cita{font-size:clamp(23px,2.9vw,32px);font-weight:600;color:var(--petrol);letter-spacing:-.025em;line-height:1.25;margin:0 0 42px;text-wrap:balance}
+.cita em{font-style:normal;color:var(--peach-deep)}
+.prin{display:grid;grid-template-columns:repeat(2,1fr);border:var(--hair);border-radius:14px;overflow:hidden;background:#fff}
+.prin article{padding:30px;border-bottom:var(--hair);position:relative;transition:background .22s}
+.prin article::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--peach);transform:scaleY(0);transform-origin:top;transition:transform .3s}
+.prin article:hover{background:var(--cream)}
+.prin article:hover::before{transform:scaleY(1)}
+.prin article:nth-child(odd){border-right:var(--hair)}
+.prin article:nth-last-child(-n+2){border-bottom:none}
+.prin h3{font-size:19px;margin-bottom:9px;display:flex;gap:12px;align-items:baseline}
+.prin h3 span{font-family:var(--mono);font-size:12px;color:var(--peach-text);letter-spacing:.1em}
+.prin p{color:var(--s700);font-size:15.5px;text-wrap:pretty}
+@media(max-width:700px){.prin{grid-template-columns:1fr}.prin article:nth-child(odd){border-right:none}.prin article:nth-last-child(2){border-bottom:var(--hair)}}
+/* faq */
+.faq{background:#fff;border-top:var(--hair);border-bottom:var(--hair)}
+.acordeon{max-width:820px;display:grid;border:var(--hair);border-radius:14px;overflow:hidden;background:var(--cream)}
+.acordeon details{border-bottom:var(--hair)}
+.acordeon details:last-child{border-bottom:none}
+.acordeon summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:600;font-size:18px;color:var(--petrol);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.acordeon summary::-webkit-details-marker{display:none}
+.acordeon summary::after{content:"";width:12px;height:12px;border-right:2px solid var(--peach-deep);border-bottom:2px solid var(--peach-deep);transform:rotate(45deg);flex:none;transition:transform .25s;margin-right:4px}
+.acordeon details[open] summary::after{transform:rotate(-135deg)}
+.acordeon details[open] summary{background:#fff}
+.acordeon .r{padding:0 24px 22px;font-size:16.5px;color:var(--s700);text-wrap:pretty;background:#fff}
+.acordeon .r b{color:var(--petrol);font-weight:600}
+/* precio */
+.precio .tabla{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}
+@media(max-width:820px){.precio .tabla{grid-template-columns:1fr}}
+.precio .fila{background:#fff;border:var(--hair);border-radius:14px;padding:24px}
+.precio .fila b{display:block;color:var(--petrol);font-size:18px;margin-bottom:6px}
+.precio .fila em{display:block;font-style:normal;font-family:var(--mono);font-size:15px;color:var(--peach-text);margin:8px 0}
+.precio .fila span{font-size:15px;color:var(--s500)}
+.precio .claves{display:flex;gap:26px;flex-wrap:wrap;font-weight:600;color:var(--petrol);font-size:16.5px}
+.precio .claves span{display:flex;gap:9px;align-items:center}
+.precio .claves span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--peach)}
+.precio .precio-cta{margin-top:30px}
+/* quienes */
+.equipo{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+@media(max-width:840px){.equipo{grid-template-columns:1fr;gap:34px}}
+.equipo p{color:var(--s700);margin-bottom:16px;text-wrap:pretty}
+.socios{display:grid;gap:14px}
+.socio{background:#fff;border:var(--hair);border-radius:12px;padding:18px 20px;display:flex;gap:16px;align-items:center;transition:transform .2s}
+.socio:hover{transform:translateX(4px)}
+.socio .foto{width:72px;height:72px;border-radius:50%;flex:none;object-fit:cover;display:block}
+.socio .hueco.foto{font-size:9px;padding:4px;border-radius:50%}
+.socio b{display:block;color:var(--petrol);font-size:16.5px}
+.socio span{font-size:14px;color:var(--s500);display:block}
+.socio a{font-family:var(--mono);font-size:13px;color:var(--petrol);display:inline-block;margin-top:4px}
+/* contacto */
+.contacto{background:var(--petrol);color:var(--cream);position:relative;overflow:hidden}
+.contacto .rejilla{-webkit-mask-image:radial-gradient(80% 90% at 85% 50%,#000 10%,transparent 70%);mask-image:radial-gradient(80% 90% at 85% 50%,#000 10%,transparent 70%)}
+.contacto .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+@media(max-width:900px){.contacto .wrap{grid-template-columns:1fr;gap:40px}}
+.contacto h2{color:var(--cream)}
+.contacto .eyebrow{color:var(--peach)}
+.contacto .intro{color:rgba(250,247,242,.78);margin-bottom:28px}
+.contacto .intro b{color:var(--cream)}
+.vias{display:grid;gap:12px}
+.vias .btn{justify-content:flex-start;width:100%;font-size:17px}
+.vias .btn small{font-weight:500;opacity:.8;margin-left:auto;font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+.tels{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.tels{grid-template-columns:1fr}}
+.tels .btn{flex-direction:column;align-items:flex-start;gap:2px;padding:14px 18px}
+.tels .btn small{margin:0;opacity:.75;font-size:12.5px;font-family:var(--sans);letter-spacing:0}
+.tels .btn span{font-family:var(--mono);font-weight:500;font-size:17px}
+.vias .correo{font-size:15px;color:rgba(250,247,242,.7);margin-top:6px}
+.vias .correo a{color:var(--cream);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(250,247,242,.35)}
+.vias .correo a:hover{color:var(--peach)}
+.form{background:rgba(250,247,242,.06);border:1px solid rgba(250,247,242,.18);border-radius:14px;padding:28px}
+.form h3{color:var(--cream);font-size:20px;margin-bottom:6px}
+.form .sub{color:rgba(250,247,242,.7);font-size:15px;margin-bottom:20px}
+.form label{display:block;font-size:14px;color:rgba(250,247,242,.8);margin-bottom:6px;font-weight:600}
+.form input:not([data-glass-host] *),.form textarea{width:100%;background:rgba(250,247,242,.08);border:1px solid rgba(250,247,242,.25);border-radius:8px;color:var(--cream);font:inherit;font-size:16px;padding:12px 14px;margin-bottom:16px}
+.form input:not([data-glass-host] *)::placeholder,.form textarea::placeholder{color:rgba(250,247,242,.4)}
+.form input:not([data-glass-host] *):focus,.form textarea:focus{outline:2px solid var(--peach);outline-offset:0;border-color:transparent}
+.form textarea{min-height:110px;resize:vertical}
+.form .priv{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:rgba(250,247,242,.7);margin-bottom:18px;line-height:1.5}
+.form .priv input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--peach)}
+.form .btn{width:100%;justify-content:center}
+.form .ok{display:none;padding:14px;border-radius:8px;background:rgba(59,122,87,.25);border:1px solid rgba(59,122,87,.6);color:var(--cream);font-size:15px;margin-top:12px}
+.form.enviado .ok{display:block}
+/* wa flotante */
+#wa-flot{position:fixed;right:18px;bottom:18px;z-index:25;width:58px;height:58px;border-radius:50%;background:#25D366;display:none;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.4)}
+#wa-flot svg{width:30px;height:30px}
+@media(max-width:820px){#wa-flot{display:grid}}
+/* footer */
+footer{padding:40px 0 100px;font-size:13px;color:var(--s500);line-height:1.75}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+@media(max-width:720px){footer .wrap{grid-template-columns:1fr;gap:22px}}
+@media(min-width:821px){footer{padding-bottom:46px}}
+footer b{color:var(--s700);font-weight:600}
+footer .mono{font-family:var(--mono);font-size:12px}
+footer .logo-pie{display:block;height:52px;width:auto;margin-bottom:14px}
+/* revelado */
+.js .rev{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rev.on{opacity:1;transform:none}
+.rev.d1{transition-delay:.09s}.rev.d2{transition-delay:.18s}.rev.d3{transition-delay:.27s}.rev.d4{transition-delay:.36s}.rev.d5{transition-delay:.45s}
+@media(max-width:640px){body{font-size:17px}section{padding:64px 0}.hero{padding:52px 0 48px}.hero p.lead{font-size:17.5px}.btn{padding:15px 20px;font-size:16px;width:100%;justify-content:center}.acciones{flex-direction:column}.intro{margin-bottom:34px;font-size:17px}.hero .nota{font-size:14px;align-items:flex-start}.prod .cuerpo{padding:20px}.caso{padding:22px 20px 20px}.medida h3{font-size:23px}.cita{margin-bottom:28px}.prin article{padding:24px 20px}.pilar{padding:24px 20px}.form{padding:22px 18px}.cifras{grid-template-columns:repeat(3,1fr);gap:8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}.caso .fl svg path{stroke-dashoffset:0}.paso::after{height:calc(100% - 44px)!important}}
+
+.pendiente{display:none!important}
+/* cambios 05/09 */
+.fila-fija{background:var(--deep);color:rgba(250,247,242,.72);padding:16px 0}
+.fila-fija .wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 0;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.fila-fija span{padding:0 18px;position:relative}
+.fila-fija span+span::before{content:"·";position:absolute;left:-4px;color:var(--peach)}
+@media(max-width:700px){.fila-fija .wrap{flex-direction:column;gap:8px}.fila-fija span+span::before{display:none}}
+#quien,#como,.faq{background:#fff;border-top:var(--hair);border-bottom:var(--hair)}
+#precio{background:var(--cream);border:0}
+.acordeon{background:var(--cream)}
+.acordeon details[open] summary,.acordeon .r{background:#fff}
+.medida.una{grid-template-columns:1fr;gap:22px}
+.medida.una .idea{margin-top:4px}
+.contacto.una .wrap{grid-template-columns:1fr}
+.contacto.una .vias{max-width:640px}
+.socio img.foto{border:2px solid var(--pmist)}
+
+/* visual SmartLayer: un documento cae y se convierte en estrato */
+.sl-doc{animation:sl-cae 5.2s cubic-bezier(.4,0,.2,1) infinite;transform-origin:0 0}
+@keyframes sl-cae{0%{transform:translateY(-30px);opacity:0}12%{opacity:1;transform:translateY(-14px)}48%{transform:translateY(58px) scaleY(1);opacity:1}56%{transform:translateY(64px) scaleY(.08);opacity:.9}62%,100%{transform:translateY(64px) scaleY(.08);opacity:0}}
+.sl-c1{animation:sl-flash 5.2s ease-out infinite}
+@keyframes sl-flash{0%,54%{filter:none}58%{filter:drop-shadow(0 0 6px rgba(232,168,124,.9))}75%,100%{filter:none}}
+.sl-c2,.sl-c3{animation:sl-asienta 5.2s ease-in-out infinite}
+@keyframes sl-asienta{0%,56%{transform:translateY(0)}64%{transform:translateY(3px)}80%,100%{transform:translateY(0)}}
+.sl-punto{animation:none}
+
+.sl-tipos text{animation:sl-tipo 5.2s ease-in-out infinite}
+.sl-tipos text:nth-child(2){animation-delay:.3s}.sl-tipos text:nth-child(3){animation-delay:.6s}.sl-tipos text:nth-child(4){animation-delay:.9s}.sl-tipos text:nth-child(5){animation-delay:1.2s}.sl-tipos text:nth-child(6){animation-delay:1.5s}
+@keyframes sl-tipo{0%,100%{opacity:.35}50%{opacity:.9}}
+
+/* fotos y vídeo de la sesión con Dalgo Studio (12/2026) */
+.hero .nota .caras{display:flex;flex:none}
+.hero .nota .caras img{width:38px;height:38px;border-radius:50%;border:2px solid var(--cream);display:block;object-fit:cover;background:var(--deep)}
+.hero .nota .caras img+img{margin-left:-11px}
+.enlace-video{font-weight:600;white-space:nowrap;border-bottom:1.5px solid var(--peach);padding-bottom:1px}
+/* socios con retrato */
+.socios{grid-template-columns:1fr 1fr;gap:16px}
+.socio{flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.socio:hover{transform:translateY(-4px)}
+.socio img.foto{width:100%;height:auto;aspect-ratio:4/5;border-radius:0;border:0;object-fit:cover;background:var(--deep)}
+.socio .datos{padding:14px 16px 16px}
+@media(max-width:420px){.socios{gap:10px}.socio .datos{padding:12px 12px 14px}.socio span{font-size:13px}.socio b{font-size:15.5px}.socio a{font-size:12px}}
+/* galería en planta */
+.galeria figure{margin:0}
+.galeria figure img{height:auto}
+.galeria figcaption{margin-top:12px;font-size:15px;color:var(--s500);line-height:1.5;text-wrap:pretty}
+.galeria figcaption b{color:var(--petrol);font-weight:600}
+/* vídeo de RIDA APPCC */
+.video{margin-top:24px;background:var(--deep);color:var(--cream);border-radius:14px;padding:36px 36px 30px;position:relative;overflow:hidden;scroll-margin-top:96px}
+.video .rejilla{background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 70% at 90% 0%,#000 10%,transparent 72%);mask-image:radial-gradient(70% 70% at 90% 0%,#000 10%,transparent 72%)}
+.video>*{position:relative}
+.video-cab{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:end;margin-bottom:26px}
+.video-cab .eyebrow{color:var(--peach);margin-bottom:12px}
+.video-cab h3{color:var(--cream);font-size:clamp(23px,2.5vw,31px);text-wrap:balance}
+.video-cab h3 em{font-style:normal;color:var(--peach)}
+.video-cab p{color:rgba(250,247,242,.74);font-size:16px;text-wrap:pretty}
+.reproductor{position:relative;border-radius:10px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.reproductor video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.reproductor .play{display:none;position:absolute;inset:0;border:0;padding:0;margin:0;cursor:pointer;background:linear-gradient(180deg,rgba(10,45,61,0) 45%,rgba(10,45,61,.6));place-items:center;color:var(--deep);font-family:var(--sans)}
+.js .reproductor .play{display:grid}
+.reproductor .play .boton{width:86px;height:86px;border-radius:50%;background:var(--peach);display:grid;place-items:center;animation:led 2.6s ease-out infinite;transition:transform .2s,background .2s}
+.reproductor .play:hover .boton,.reproductor .play:focus-visible .boton{transform:scale(1.07);background:#EDB48E}
+.reproductor .play svg{width:32px;height:32px;margin-left:6px}
+.reproductor .play .dur{position:absolute;left:22px;bottom:18px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream)}
+.js .reproductor.en-marcha .play{display:none}
+.capitulos{list-style:none;margin:18px 0 0;padding:0;display:none;flex-wrap:wrap;gap:8px}
+.js .capitulos{display:flex}
+.capitulos button{font:inherit;font-size:14px;line-height:1.3;background:none;color:rgba(250,247,242,.82);border:1px solid rgba(250,247,242,.22);border-radius:999px;padding:7px 14px 7px 11px;cursor:pointer;display:flex;gap:9px;align-items:center;text-align:left;transition:border-color .2s,color .2s,background .2s}
+.capitulos button span{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--peach)}
+.capitulos button:hover{border-color:var(--peach);color:var(--cream)}
+.capitulos button[aria-current="true"]{background:var(--peach);border-color:var(--peach);color:var(--deep)}
+.capitulos button[aria-current="true"] span{color:var(--deep)}
+@media(max-width:820px){.video{padding:26px 18px 20px}.video-cab{grid-template-columns:1fr;gap:12px;margin-bottom:20px}.reproductor .play .boton{width:68px;height:68px}.reproductor .play svg{width:26px;height:26px}.reproductor .play .dur{left:14px;bottom:12px;font-size:11px}.js .capitulos{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:16px -18px 0;padding:0 18px 2px;scroll-padding:0 18px}.capitulos::-webkit-scrollbar{display:none}.capitulos li{flex:none}.capitulos button{font-size:13px;white-space:nowrap}}
+/* versión corta (12/2026) */
+.sectores-linea{margin-top:30px;font-size:16.5px;color:var(--s500);max-width:72ch;text-wrap:pretty}
+.sectores-linea b{color:var(--petrol);font-weight:600}
+/* quiénes: los socios en pequeño y la foto de los dos, juntos */
+@media(min-width:841px){.equipo{grid-template-columns:1.1fr .9fr;align-items:center}}
+.socios{grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.socio{flex-direction:row;align-items:center;gap:14px;padding:10px 14px 10px 10px}
+.socio:hover{transform:translateY(-3px)}
+.socio img.foto{width:72px;height:90px;aspect-ratio:auto;border-radius:9px;flex:none}
+.socio .datos{padding:0;min-width:0}
+.socio span{font-size:13.5px;line-height:1.4}
+.juntos{margin:0;position:relative}
+.juntos img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;background:var(--s100)}
+.juntos figcaption{position:absolute;left:14px;bottom:14px;background:rgba(250,247,242,.86);color:var(--petrol);font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;font-weight:500;line-height:1}
+@media(max-width:840px){.juntos img{aspect-ratio:4/3;object-position:50% 32%}.juntos figcaption{bottom:auto;top:14px}}
+@media(max-width:560px){.socios{grid-template-columns:1fr}}
+/* los productos, en tableta y móvil, de lado (como la galería): en vez de uno debajo de otro */
+@media(max-width:960px){.prods{grid-template-columns:none;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 28px;margin:0 -28px;padding:4px 28px 12px;gap:14px;scrollbar-width:none}.prods::-webkit-scrollbar{display:none}.prod{scroll-snap-align:start}.prod:hover{transform:none}}
+@media(min-width:701px) and (max-width:960px){.prods{grid-auto-columns:45%}}
+/* los compromisos, en el móvil, de lado */
+@media(max-width:700px){.prin{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 28px;margin:0 -28px;padding:0 28px 8px;gap:12px;border:0;border-radius:0;background:none;scrollbar-width:none}.prin::-webkit-scrollbar{display:none}.prin article,.prin article:nth-child(odd),.prin article:nth-last-child(2){border:var(--hair);border-radius:14px;background:#fff;scroll-snap-align:start}}
+/* la galería, en el móvil, de lado */
+@media(max-width:700px){.galeria{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 28px;margin:22px -28px 0;padding:0 28px 6px;gap:12px;scrollbar-width:none}.galeria::-webkit-scrollbar{display:none}.galeria figure{scroll-snap-align:start}}
+/* SmartLayer por dentro: sin JavaScript, los módulos en rejilla; con él, la isla los pasa a pestañas */
+.sl{margin-top:24px;background:#fff;border:var(--hair);border-radius:14px;padding:40px 40px 34px;scroll-margin-top:96px}
+.sl-cab{max-width:760px;margin-bottom:28px}.sl-cab h3{font-size:clamp(24px,2.6vw,32px);color:var(--petrol);text-wrap:balance}.sl-cab h3 em{font-style:normal;color:var(--peach-text)}.sl-cab p{margin-top:12px;color:var(--s700);font-size:16.5px;text-wrap:pretty}
+.sl-mods{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.sl-mod img{width:100%;height:auto;border-radius:10px;border:var(--hair);display:block}.sl-txt h4{font-size:18px;color:var(--petrol);margin:14px 0 6px}.sl-txt p{font-size:15px;color:var(--s700)}.sl-txt ul{margin:10px 0 0;padding-left:18px;font-size:14.5px;color:var(--s700)}
+.sl-tambien{margin-top:26px;padding-top:18px;border-top:var(--hair);font-size:15px;color:var(--s700);text-wrap:pretty}.sl-tambien b{color:var(--petrol)}
+.sl-estado{display:inline-flex;align-items:center;gap:7px;margin:14px 0 -6px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#2f6b47}
+.sl-estado::before{content:"";width:7px;height:7px;border-radius:50%;background:#3b8a5c}
+[data-estado="En desarrollo"] .sl-estado{color:#a4572a}
+[data-estado="En desarrollo"] .sl-estado::before{background:#e8a87c}
+.sl-modelos{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
+.sl-modelos span{width:100%;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--peach-text)}
+.sl-modelos b{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--petrol);background:#eef3f5;border:1px solid rgba(15,61,82,.12);border-radius:7px;padding:4px 9px;line-height:1}
+@media(max-width:820px){.sl{padding:26px 18px 22px}.sl-mods{grid-template-columns:1fr}}
+/* Mientras llega el cristal (~0,6 s), lo que va a sustituir arriba del todo espera sin verse, y luego entra ya de
+   cristal con un fundido: así no se ve el cambio de los botones normales a los de cristal. */
+html.cristal-espera nav .wrap>:not(.logo),html.cristal-espera .hero .acciones,html.cristal-espera .hero .nota .caras,html.cristal-espera #wa-flot{opacity:0}
+html.cristal :is(nav .wrap>:not(.logo),.hero .acciones,.hero .nota .caras){transition:opacity .35s ease}
+}
+</style>
+<link rel="preload" href="../assets/cristal/cristal.js" as="script" fetchpriority="high">
+<link rel="stylesheet" href="../assets/cristal/cristal.css">
+<script>
+// cristal-espera (ver arriba): lo quita el cristal al montarse. Si no llega en 3 s, sale lo normal.
+document.documentElement.classList.add('js', 'cristal-espera')
+setTimeout(function () { document.documentElement.classList.remove('cristal-espera') }, 3000)
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://ridasystems.com/#empresa","name":"RIDA Technology","legalName":"RIDA TECHNOLOGY, S.L.","url":"https://ridasystems.com/","logo":"https://ridasystems.com/img/rida-logo-petrol.png","image":"https://ridasystems.com/img/og-rida.png","description":"Sistemes per a negocis que tenen més feina que mans: autocontrol sanitari, monitoratge amb sensors, gestió documental i automatització de processos.","telephone":"+34615492739","email":"gerencia@ridasystems.com","address":{"@type":"PostalAddress","streetAddress":"Calle Duque de Sesto 30, 1.º A","postalCode":"28009","addressLocality":"Madrid","addressCountry":"ES"},"areaServed":{"@type":"Country","name":"Espanya"},"foundingDate":"2026-08-21","founder":[{"@type":"Person","name":"Marc Casas López"},{"@type":"Person","name":"Gerard Pérez González"}],"vatID":"B93952349","sameAs":[]}
+</script>
+</head>
+<body id="top">
+<a class="saltar" href="#suena">Salta al contingut</a>
+<div id="prog"></div>
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="RIDA Technology · inici"><img src="../assets/img/d7ed77c4.png" alt="RIDA Technology" width="600" height="300"></a>
+    <button id="menu" aria-label="Menú" aria-expanded="false" aria-controls="lista"><svg viewBox="0 0 24 24"><path class="a" d="M4 6h16"></path><path class="b" d="M4 12h16"></path><path class="c" d="M4 18h16"></path></svg></button>
+    <ul id="lista">
+      <li><a href="#suena">Et sona?</a></li>
+      <li><a href="#vemos">Com ho fem</a></li>
+      <li><a href="#quienes">Qui som</a></li>
+      <li><a href="#que">Què tenim</a></li>
+      <li><a href="#precio">Preu</a></li>
+      <li><a href="#faq">Preguntes</a></li>
+      <li class="li-idioma"><span class="idioma"><a href="/" lang="es">ES</a><a href="/ca/" aria-current="page" lang="ca">CA</a></span></li>
+      <li><a class="cta" href="#contacto" data-cristal="petroleo" data-cristal-clases="h-10! px-[18px]! py-0! text-[15.5px]! max-[1000px]:mt-2.5 max-[1000px]:h-12! max-[1000px]:w-full">Parlem</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="rejilla"></div><div class="barrido"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">RIDA Technology · Sistemes per a negocis que evolucionen</div>
+      <h1>El teu negoci funciona.<br>Però hi ha coses que encara depenen que <em>algú se’n recordi.</em></h1>
+      <p class="lead">Nosaltres fem que no depenguin de ningú. Que ningú no copiï malament un número, que ningú no entengui una altra cosa, que no es perdi cap paper. Tant és si tens un obrador, un magatzem, un taller o una oficina: tu ens expliques com treballes i nosaltres t’ensenyem el que es pot fer sol.</p>
+      <div class="acciones">
+        <a class="btn peach" href="#contacto" data-cristal="principal" data-cristal-ola="">Explica’ns com treballeu <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+        <a class="btn ghost" href="#video" data-cristal="claro" data-cristal-clases="max-h-12!"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"></path></svg>Mira el vídeo · 1:39</a>
+      </div>
+      <div class="nota"><span class="caras"><img src="../assets/fotos/cara-marc-96.jpg" srcset="../assets/fotos/cara-marc-96.jpg 1x, ../assets/fotos/cara-marc-192.jpg 2x" alt="" width="38" height="38"><img src="../assets/fotos/cara-gerard-96.jpg" srcset="../assets/fotos/cara-gerard-96.jpg 1x, ../assets/fotos/cara-gerard-192.jpg 2x" alt="" width="38" height="38"></span><span>T’atenen <b>Marc o Gerard</b>, els que dissenyen i instaŀlen el sistema. Sense comercials, sense tecnicismes.</span></div>
+    </div>
+    <div>
+      <svg class="esquema" viewBox="0 0 570 420" role="img" aria-label="Esquema: sensors i pantalles al negoci envien dades a RIDA, que avisa per WhatsApp, truca per telèfon i deixa el registre signat">
+        <g class="anillo"><circle cx="280" cy="210" r="86" fill="none" stroke="rgba(250,247,242,.16)" stroke-dasharray="3 9"></circle></g>
+        <circle cx="160" cy="74" r="14" fill="none" stroke="rgba(232,168,124,.55)" class="ping"></circle>
+        <circle cx="160" cy="74" r="14" fill="none" stroke="rgba(232,168,124,.55)" class="ping ping2"></circle><circle cx="160" cy="74" r="4" fill="#E8A87C"></circle>
+        <path class="cable" d="M160 74 C 215 74 200 176 226 200"></path>
+        <path class="cable" d="M160 330 C 215 330 200 240 226 222"></path>
+        <path class="cable" d="M334 176 C 372 160 380 96 408 90"></path>
+        <path class="cable" d="M340 210 H 408"></path>
+        <path class="cable" d="M334 244 C 372 260 380 324 408 330"></path>
+        <rect class="caja" x="4" y="40" width="156" height="68" rx="10"></rect>
+        <text class="rot" x="20" y="64">CAMBRA · SONDA</text>
+        <text class="dato" x="20" y="90" id="temp">−20,4 °C</text>
+        <rect class="caja" x="4" y="296" width="184" height="68" rx="10"></rect>
+        <text class="rot" x="20" y="320">PANTALLA A PLANTA</text>
+        <text class="tit" x="20" y="346">Part signat</text>
+        <circle cx="172" cy="318" r="4" fill="#3B7A57" class="parpa"></circle>
+        <circle cx="280" cy="210" r="54" fill="rgba(250,247,242,.07)" stroke="rgba(250,247,242,.3)"></circle>
+        <text class="tit" x="280" y="206" text-anchor="middle" font-size="17">RIDA</text>
+        <text class="rot" x="280" y="226" text-anchor="middle">HO FA SOL</text>
+        <rect class="caja" x="408" y="60" width="158" height="60" rx="10"></rect>
+        <text class="rot" x="424" y="84">AVÍS</text>
+        <text class="tit" x="424" y="105">WhatsApp</text>
+        <rect class="caja" x="408" y="180" width="158" height="60" rx="10"></rect>
+        <text class="rot" x="424" y="204">SI NINGÚ NO RESPON</text>
+        <text class="tit" x="424" y="225">Trucada</text>
+        <rect class="caja" x="408" y="300" width="158" height="60" rx="10"></rect>
+        <text class="rot" x="424" y="324">FINAL DEL DIA</text>
+        <text class="tit" x="424" y="345">Informe llest</text>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M160 74 C 215 74 200 176 226 200"></animateMotion></circle>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M160 330 C 215 330 200 240 226 222"></animateMotion></circle>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.2s" begin=".6s" repeatCount="indefinite" path="M334 176 C 372 160 380 96 408 90"></animateMotion></circle>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.2s" begin="1.6s" repeatCount="indefinite" path="M334 244 C 372 260 380 324 408 330"></animateMotion></circle>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="prueba pendiente">
+  <div class="wrap">
+    <div class="logos" aria-label="Clients"><div class="hueco">[Logo client 1]</div><div class="hueco">[Logo client 2]</div><div class="hueco">[Logo client 3]</div><div class="hueco">[Logo client 4]</div></div>
+    <blockquote class="cita-cli" style="margin:0"><p>"Amb la feina tan desorganitzada que tinc, només puc marxar de vacances una setmana a l’any. Necessito que m’ajudeu a canviar-ho."</p><small>[NOM] · [EMPRESA]</small></blockquote>
+    <div class="cifras" data-src="../datos.json"><div><b data-key="controles">[N]</b><span>controls signats aquest mes</span></div><div><b data-key="avisos">[N]</b><span>avisos enviats</span></div><div><b data-key="sensores">[N]</b><span>sensors vigilant ara</span></div></div>
+  </div>
+</div>
+
+<div class="fila-fija"><div class="wrap" data-cristal-franja="Res no es copia a mà · Només avisa qui toca · A punt per a l’inspector o l’auditor · Funciona encara que caigui internet · La documentació, sempre al dia"><span>Res no es copia a mà</span><span>Només avisa qui toca</span><span>A punt per a l’inspector o l’auditor</span><span>Funciona encara que caigui internet</span><span>La documentació, sempre al dia</span></div></div>
+
+<main>
+<section id="suena">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Et sona?</div>
+      <h2>Coses que passen a qualsevol negoci. <em>I que no haurien de passar.</em></h2>
+      <p class="intro">Cap no és un drama. Però totes es repeteixen, totes costen diners i totes depenen que algú estigui atent aquell dia.</p>
+    </div>
+    <div class="suena" data-cristal-casos="">
+      <article class="caso rev" data-sector="Alimentació"><span class="sector">Alimentació</span><div class="hoy"><small>Avui</small>La cambra es va aturar dissabte a la tarda. Ningú no se’n va assabentar fins dilluns.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Amb RIDA</span></div><div class="con">Un sensor avisa per <b>WhatsApp en un minut</b> i, si ningú no contesta, <b>truca per telèfon</b>.</div></article>
+      <article class="caso rev d1" data-sector="Magatzem"><span class="sector">Magatzem</span><div class="hoy"><small>Avui</small>L’albarà deia 40 caixes. En van arribar 38. Es va apuntar en un paper que ja ningú no troba.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Amb RIDA</span></div><div class="con">Es registra en una pantalla a l’instant, <b>amb la foto de l’albarà</b>, i la diferència arriba sola a compres.</div></article>
+      <article class="caso rev d2" data-sector="Oficina"><span class="sector">Oficina</span><div class="hoy"><small>Avui</small>Cada matí algú passa els parts de paper a l’Excel. De vegades s’hi cola un número.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Amb RIDA</span></div><div class="con">La dada entra <b>una sola vegada, allà on es produeix</b>, i ja és a tot arreu.</div></article>
+      <article class="caso rev" data-sector="Taller"><span class="sector">Taller</span><div class="hoy"><small>Avui</small>El cotxe estava llest a les 12. Al client el van avisar a les 18, quan algú se’n va recordar.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Amb RIDA</span></div><div class="con">En marcar la reparació com a acabada, <b>el client rep l’avís a l’instant</b>.</div></article>
+      <article class="caso rev d1" data-sector="Documents"><span class="sector">Documents</span><div class="hoy"><small>Avui</small>On és l’albarà d’aquella comanda de març? Mitja hora buscant entre carpetes i correus.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Amb RIDA</span></div><div class="con">Ho preguntes <b>com a un company</b> i apareix. Desat <b>sense que ningú el pugui tocar</b>.</div></article>
+      <article class="caso rev d2" data-sector="Comerç"><span class="sector">Comerç</span><div class="hoy"><small>Avui</small>Tens tres programes que no es parlen entre ells. I tu fent de pont, copiant de l’un a l’altre.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Amb RIDA</span></div><div class="con">Els connectem <b>sense canviar-ne cap</b>. Tu deixes de fer de pont.</div></article>
+    </div>
+    <p class="sectores-linea rev">El mateix en <b>obradors, càrnies, restaurants, magatzems, cellers, tallers, hotels, oficines i comerços</b>. Un sistema no es cansa, no interpreta i no s’oblida.</p>
+  </div>
+</section>
+
+
+<section id="vemos" class="vemos">
+  <div class="wrap">
+    <div class="dos">
+      <div class="rev">
+        <div class="eyebrow">Com ho fem</div>
+        <h2>No cal que sàpigues què és possible. <em>Aquesta és la nostra feina.</em></h2>
+        <p class="g" style="margin-top:18px">Som enginyers: mirem com treballes i veiem <b>on es pot treure feina, risc i errors</b>. Gairebé ningú no ens demana «un sistema»; ens arriben amb un problema concret i, en veure’ls treballar, apareixen <b>cinc coses més que es podien fer soles</b>.</p>
+        <a class="btn peach" href="#contacto" style="margin-top:8px" data-cristal="principal" data-cristal-visita="">Demana una visita <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+      </div>
+      <div class="pasos" id="pasos" data-cristal-pasos="">
+        <div class="paso rev"><div class="n">01</div><div><b>Venim a veure’t</b><span>Veiem com es treballa de debò: què s’apunta, qui ho fa, on s’hi cola un error.</span></div></div>
+        <div class="paso rev d1"><div class="n">02</div><div><b>T’expliquem el que hem vist</b><span>En un full, sense tecnicismes. Tu decideixes per on començar.</span></div></div>
+        <div class="paso rev d2"><div class="n">03</div><div><b>Preu clar, tancat</b><span>Saps què costa abans de començar. Sense sorpreses ni lletra petita.</span></div></div>
+        <div class="paso rev d3"><div class="n">04</div><div><b>Ho muntem nosaltres</b><span>Programes, pantalles, sensors. Ho instaŀlem sense aturar el negoci.</span></div></div>
+        <div class="paso rev d4"><div class="n">05</div><div><b>Ens quedem al teu costat</b><span>Per etapes, al ritme de la teva gent. Quan alguna cosa falla, ho arregla qui ho va fer.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quienes">
+  <div class="wrap">
+    <div class="eyebrow rev">Qui som</div>
+    <div class="equipo">
+      <div class="rev">
+        <h2>Dos enginyers que es van conèixer construint un cotxe de curses.</h2>
+        <p style="margin-top:18px">Marc Casas i Gerard Pérez es van conèixer a Formula Student, construint un monoplaça amb un equip de la universitat. D’aquí ve la manera de treballar de RIDA: abans de tocar res, entendre el problema, i triar mirant les tres cares que importen, la tècnica, la d’execució i l’econòmica. <b>La millor solució gairebé mai no és la més completa. És la que encaixa.</b></p>
+        <p>Treballem amb petites i mitjanes empreses: són les que més ho necessiten i a les que menys se’ls ofereix. Som dos, i creixerem només quan calgui per atendre’t millor. Mentrestant, <b>qui dissenya el teu sistema és el mateix que l’instaŀla i que agafa el telèfon quan truques.</b></p>
+      <div class="socios">
+        <div class="socio"><img class="foto" src="../assets/fotos/socio-marc-360.jpg" srcset="../assets/fotos/socio-marc-360.jpg 360w, ../assets/fotos/socio-marc-720.jpg 720w" sizes="(max-width:840px) 50vw, 240px" width="720" height="900" loading="lazy" alt="Marc Casas, soci fundador de RIDA Technology"><div class="datos"><b>Marc Casas</b><span>Soci fundador · desenvolupament i sistemes</span><a href="tel:+34675539201">+34 675 539 201</a></div></div>
+        <div class="socio"><img class="foto" src="../assets/fotos/socio-gerard-360.jpg" srcset="../assets/fotos/socio-gerard-360.jpg 360w, ../assets/fotos/socio-gerard-720.jpg 720w" sizes="(max-width:840px) 50vw, 240px" width="720" height="900" loading="lazy" alt="Gerard Pérez, soci fundador i administrador únic de RIDA Technology"><div class="datos"><b>Gerard Pérez</b><span>Soci fundador i administrador únic · producte i desenvolupament</span><a href="tel:+34615492739">+34 615 492 739</a></div></div>
+      </div>
+      </div>
+      <figure class="juntos rev d1"><img src="../assets/fotos/equipo-portatil-600.jpg" srcset="../assets/fotos/equipo-portatil-600.jpg 600w, ../assets/fotos/equipo-portatil-1000.jpg 1000w" sizes="(max-width:840px) 100vw, 480px" width="1000" height="1250" loading="lazy" alt="Marc Casas i Gerard Pérez treballant junts amb el portàtil, a l’oficina"><figcaption>Marc i Gerard, a l’oficina</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+
+<section id="que">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Què tenim</div>
+      <h2>Dos sistemes que ja funcionen en negocis reals <em>i una base en desenvolupament continu per construir el que calgui.</em></h2>
+      <p class="intro">APPCC i Monitoring els fan servir cada dia empreses com la teva; SmartLayer és en desenvolupament continu. Si el que necessites no encaixa en cap, ho construïm sobre la mateixa base.</p>
+    </div>
+    <div class="prods">
+      <article class="prod rev">
+        <div class="visual" data-cristal-visual="appcc">
+          <svg viewBox="0 0 300 184" aria-hidden="true">
+            <g transform="translate(14,5)"><path d="M208 24 C221 32 237 37 256 37 V84 C256 115 237 138 208 151 C179 138 160 115 160 84 V37 C179 37 195 32 208 24 Z" fill="rgba(250,247,242,.08)" stroke="#FAF7F2" stroke-width="2.2" stroke-linejoin="round"></path>
+            <path d="M187 86 l15 16 28 -34" fill="none" stroke="#E8A87C" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="68" stroke-dashoffset="68"><animate attributeName="stroke-dashoffset" from="68" to="0" dur=".9s" begin="1.9s" fill="freeze"></animate></path></g>
+            <g font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="rgba(250,247,242,.62)" letter-spacing="1"><text x="42" y="40">TEMP CAMBRA</text><text x="42" y="64">NETEJA</text><text x="42" y="88">RECEPCIÓ</text><text x="42" y="112">TRAÇABILITAT</text></g>
+            <g fill="none" stroke="#3B7A57" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="14" stroke-dashoffset="14">
+              <path transform="translate(20,32)" d="M0 0 l4 5 7 -9"><animate id="t1" attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="0.3s;t3.end+4s" fill="freeze"></animate></path>
+              <path transform="translate(20,56)" d="M0 0 l4 5 7 -9"><animate attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="t1.end+.35s" fill="freeze"></animate></path>
+              <path transform="translate(20,80)" d="M0 0 l4 5 7 -9"><animate attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="t1.end+.7s" fill="freeze"></animate></path>
+              <path transform="translate(20,104)" d="M0 0 l4 5 7 -9"><animate id="t3" attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="t1.end+1.05s" fill="freeze"></animate></path>
+            </g>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="tag">Ja funciona</span>
+          <h3 class="con-icono"><img src="../assets/img/appcc-icono.png" alt="" width="40" height="40" loading="lazy">RIDA APPCC</h3>
+          <p>L’autocontrol sanitari sense paper: una pantalla guia l’operari, cada signatura va amb el seu PIN i, si alguna cosa surt del previst, Qualitat rep l’avís. En tancar, el PDF per a l’inspector. <a class="enlace-video" href="#video">Mira’l funcionant ▸</a></p>
+          <div class="para">Per a <b>obradors i empreses alimentàries</b> que porten l’APPCC en paper o en Excel.</div>
+        </div>
+      </article>
+      <article class="prod rev d1">
+        <div class="visual" data-cristal-visual="monitoring">
+          <svg viewBox="0 -14 300 198" aria-hidden="true" id="graf">
+            <g stroke="rgba(250,247,242,.12)" stroke-width="1"><path d="M20 40 H280"></path><path d="M20 84 H280"></path><path d="M20 128 H280"></path></g>
+            <path d="M20 56 H280" stroke="#C9774A" stroke-width="1.2" stroke-dasharray="4 5"></path>
+            <text x="24" y="68" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#E8A87C" letter-spacing="1">LÍMIT −18 °C</text>
+            <path id="linea" fill="none" stroke="#E8A87C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle id="punta" r="4" fill="#FAF7F2"></circle>
+            <g id="alerta" opacity="0"><rect x="20" y="8" width="130" height="26" rx="6" fill="#B0353D"></rect><text x="85" y="25" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#FAF7F2" letter-spacing="1">FORA DE RANG</text></g>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="tag">Ja funciona</span>
+          <h3 class="con-icono"><img src="../assets/img/d8698113.png" alt="" width="40" height="40" loading="lazy">RIDA Monitoring</h3>
+          <p>Sensors que vigilen cambres, dipòsits i sales les 24 hores. Si alguna cosa surt de rang, avisa per WhatsApp i, si ningú no respon, truca. Funciona encara que caigui internet. En uns dipòsits d’infusions, així es va veure que el fons es congelava abans que la superfície.</p>
+          <div class="para">Per a <b>qui no es pot permetre que alguna cosa falli</b> un diumenge a la nit.</div>
+        </div>
+      </article>
+      <article class="prod rev d2">
+        <div class="visual" data-cristal-visual="smartlayer">
+          <svg viewBox="0 0 300 184" aria-hidden="true" class="sl-vis">
+            <g transform="translate(150,66) scale(.8)">
+              <g class="sl-capa sl-c3" style="animation-delay:0s"><path d="M0 -26 L52 0 L0 26 L-52 0 Z" fill="none" stroke="rgba(250,247,242,.28)" stroke-width="9" stroke-linejoin="round" transform="translate(0,34)"></path></g>
+              <g class="sl-capa sl-c2" style="animation-delay:0s"><path d="M0 -26 L52 0 L0 26 L-52 0 Z" fill="none" stroke="rgba(250,247,242,.55)" stroke-width="9" stroke-linejoin="round" transform="translate(0,12)"></path></g>
+              <g class="sl-capa sl-c1"><path d="M0 -26 L52 0 L0 26 L-52 0 Z" fill="none" stroke="#FAF7F2" stroke-width="9" stroke-linejoin="round" transform="translate(0,-10)"></path></g>
+              <g class="sl-doc"><rect x="-14" y="-90" width="28" height="36" rx="4" fill="#FAF7F2"></rect><path d="M-7 -78 h14 M-7 -70 h14 M-7 -62 h9" stroke="#0F3D52" stroke-width="2.4" stroke-linecap="round"></path></g>
+            </g>
+            <text x="150" y="172" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="rgba(250,247,242,.6)" letter-spacing="1.5">EL QUE ENTRA, ES QUEDA TAL QUAL</text>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="tag pronto">En desenvolupament continu</span>
+          <h3 class="con-icono"><img src="../assets/img/4963bc7d.png" alt="" width="40" height="40" loading="lazy">SmartLayer</h3>
+          <p>El programa central de l’empresa. Comença per la gestió documental i creix amb correu, comptabilitat, recursos humans, distribució i el que calgui. Ho trobes tot preguntant com parles, amb el document i la pàgina d’on surt. <a class="enlace-video" href="#smartlayer">Mira’l per dins ▸</a></p>
+          <div class="para">Per a <b>qui té els papers repartits</b> entre el despatx, el gestor i una carpeta.</div>
+        </div>
+      </article>
+    </div>
+    <div class="sl rev" id="smartlayer" data-cristal-smartlayer="">
+      <div class="sl-cab">
+        <div class="eyebrow">SmartLayer, per dins</div>
+        <h3>El programa central de la teva empresa. <em>El que entra s’ordena sol, i el que venç t’avisa.</em></h3>
+        <p>Comença per la gestió documental: el que arriba per correu o s’escaneja s’arxiva amb el seu nom, a la seva carpeta. A sobre s’encenen els mòduls que calguin (comptabilitat, recursos humans, distribució…), i tots comparteixen la mateixa agenda de clients i proveïdors.</p>
+      </div>
+      <div class="sl-mods">
+        <article class="sl-mod" data-corto="Avui" data-icono="hoy" data-estado="En funcionament" data-nota="Et toquen 15 · la resta, sola"><img src="../assets/smartlayer/hoy.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, pantalla d’inici: el que li toca a cada persona, amb respostes ja escrites i el que venç"><div class="sl-txt"><p class="sl-estado">En funcionament</p><h4>En entrar, el que et toca</h4><p>La pantalla d’inici de cada persona: una sola llista, per urgència, amb el que ha arribat, el que espera una decisió teva i el que venç.</p><ul><li>El que ha entrat les últimes hores, ja ordenat i repartit.</li><li>Els documents pendents de decidir, junts en una safata.</li><li>El que venç (una assegurança, un contracte, una revisió) avisa abans.</li><li>Cada matí, l’informe de pagaments i terminis al teu correu.</li><li>El que és teu i el que no porta ningú, per separat; la campana només avisa qui toca.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Gestió documental" data-icono="archivo" data-estado="En funcionament" data-nota="v1 · actual · res no es perd"><img src="../assets/smartlayer/archivo.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, gestió documental: un contracte obert amb la seva fitxa i el seu historial de versions"><div class="sl-txt"><p class="sl-estado">En funcionament</p><h4>Cada paper a la seva carpeta, i res no es perd</h4><p>Factures, contractes, escriptures, assegurances, nòmines. El que entra, per correu, escanejat o pujat a mà, es reconeix, s’anomena i s’arxiva sol, amb la seva fitxa.</p><ul><li>Reconeix què és cada document, també els escanejats.</li><li>Carpetes amb permisos: cada departament veu el que és seu.</li><li>Un visor per obrir-ho tot sense descarregar res.</li><li>Una versió nova no trepitja l’anterior, i el que s’esborra va a la paperera.</li><li>S’hi incorpora l’arxiu antic del servidor de l’oficina.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Correu" data-icono="correo" data-estado="En funcionament" data-nota="Factura que arriba, arxivada"><img src="../assets/smartlayer/correo.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, el correu: una factura rebuda amb l’adjunt i el botó per respondre amb l’assistent"><div class="sl-txt"><p class="sl-estado">En funcionament</p><h4>El correu, llegit i arxivat</h4><p>Connecta les bústies de l’empresa, de Microsoft 365 o de Google, també les compartides. Cada adjunt es desa a la seva carpeta i la resposta t’espera com a esborrany.</p><ul><li>La factura que arriba per correu passa sola a Comptabilitat.</li><li>Converses com a Gmail, amb el correu brossa a part.</li><li>Contestes des del mateix lloc, amb l’ajuda de l’assistent.</li><li>Enviar correus és un permís a part a cada bústia, i ve desactivat.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Assistent" data-icono="asistente" data-estado="En funcionament" data-nota="Respon i ensenya la pàgina"><img src="../assets/smartlayer/asistente.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, l’assistent: contesta quant es paga de lloguer i ensenya la pàgina del contracte d’on ho treu"><div class="sl-txt"><p class="sl-estado">En funcionament</p><h4>Pregunta-li com a un company</h4><p>«Quant paguem pel lloguer de la nau?» Contesta en una frase i t’ensenya el document i la pàgina d’on ho treu.</p><ul><li>Suma, compta i agrupa factures i xifres: «quant portem gastat en gasoil aquest any?».</li><li>Accepta encàrrecs llargs («reuneix-me les factures de maig») i deixa el resultat a l’arxiu.</li><li>Només consulta: no canvia res pel seu compte.</li><li>El tens a mà a cada pantalla.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Comptabilitat" data-icono="contabilidad" data-estado="En funcionament" data-nota="IVA del 4T · espera el teu sí"><img src="../assets/smartlayer/impuestos.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, comptabilitat: els impostos del trimestre calculats i a punt per presentar, i els ja presentats"><div class="sl-txt"><p class="sl-estado">En funcionament</p><h4>Les factures revisades i els impostos presentats</h4><p>Llegeix les factures de compra i de venda i només t’ensenya les que no quadren. Cada impost surt calculat casella a casella, amb l’origen de cada xifra, i es presenta a Hisenda amb el certificat de l’empresa quan tu dones el sí.</p><p class="sl-modelos"><span>Presenta a Hisenda</span> <b>303</b> <b>349</b> <b>115</b> <b>123</b> <b>390</b> <b>347</b> <b>180</b> <b>193</b> <b>202</b> <b>SII</b></p><ul><li>El banc connectat: casa cada cobrament i cada pagament amb la seva factura i explica el que no quadra.</li><li>Prepara el fitxer de pagaments a proveïdors per al banc.</li><li>Diari, major, sumes i saldos, llibres d’IVA, immobilitzat i amortitzacions.</li><li>Treballa al costat del teu programa de comptabilitat (a3…): compara els llibres i avisa de les diferències.</li><li>En tancar l’any, deixa preparats els comptes anuals i la legalització dels llibres.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Recursos humans" data-icono="rrhh" data-estado="En funcionament" data-nota="La nòmina de gener va sola"><img src="../assets/smartlayer/rrhh.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, recursos humans: la nòmina del mes, el model 111 i una alta a la Seguretat Social"><div class="sl-txt"><p class="sl-estado">En funcionament</p><h4>La plantilla, del contracte a la nòmina</h4><p>L’expedient de cada persona amb el seu contracte, les seves nòmines, el seu fitxatge, les seves vacances i les seves baixes. La nòmina es calcula aquí (conveni, IRPF, cotització, embargaments) i tu la tanques i la pagues.</p><p class="sl-modelos"><span>Models i tràmits</span> <b>111</b> <b>190</b> <b>145</b> <b>Contrat@</b> <b>Sistema RED</b></p><ul><li>El contracte surt de la plantilla i del conveni, i se signa per enllaç des del mòbil.</li><li>Amb Contrat@, el contracte arriba al SEPE sense haver-lo de teclejar un altre cop.</li><li>Seguretat Social amb el Sistema RED: altes, baixes i la liquidació del mes, que una persona revisa abans d’enviar (en implantació).</li><li>Rebuts, fitxer de transferències per al banc i els assentaments de cada nòmina.</li><li>Portal de l’empleat: cada persona fitxa i veu la seva jornada, les seves vacances, la seva nòmina i els seus papers.</li><li>Cada tràmit amb el seu organisme, el seu termini i el seu estat, amb les notificacions de la DEHú.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Distribuïdor" data-icono="distribuidor" data-estado="En desenvolupament" data-nota="Termini en risc: avisa a temps"><img src="../assets/smartlayer/distribuidor.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, distribuïdor: el resum de vendes i compres amb les comandes que demanen atenció"><div class="sl-txt"><p class="sl-estado">En desenvolupament</p><h4>Per a distribuïdores: del correu del client a l’enviament</h4><p>Llegeix les bústies de vendes i de compres, aparta el que és personal i reparteix la resta per departament. Cada correu s’uneix a la seva comanda o a la seva oferta amb la resposta preparada, i una persona fa sempre l’últim clic.</p><ul><li>Comandes de venda, i ofertes i licitacions per obra.</li><li>Compres a proveïdors amb els seus terminis: avisa de la que no arribarà a la data promesa al client.</li><li>Recepcions i enviaments amb transportista i seguiment; l’estoc el consulta al teu ERP.</li><li>Catàleg amb els codis i les equivalències de cada proveïdor.</li><li>Vendes, compres, magatzem i gerència: cadascú veu el que és seu.</li><li>Connectat a GO!Manage: les vendes s’enregistren amb un clic.</li></ul></div></article>
+      </div>
+      <p class="sl-tambien">I a més: <b>Administració</b>, amb els comptes, els departaments i el certificat digital de l’empresa; <b>les notificacions</b> de la DEHú i e-NOTUM, que només s’obren quan algú ho decideix; i <b>una sola agenda</b> de clients i proveïdors per a tot. Cada mòdul es contracta a part. Les captures són d’empreses d’exemple.</p>
+    </div>
+    <div class="video rev" id="video">
+      <div class="rejilla"></div>
+      <div class="video-cab">
+        <div>
+          <div class="eyebrow">RIDA APPCC, a planta</div>
+          <h3>De l’ordre de producció a l’informe APPCC, <em>sense ni un paper.</em></h3>
+        </div>
+        <p>Enregistrat en una planta de sucs que el fa servir cada dia: l’ordre es crea a l’oficina, arriba a la pantalla de planta, cada control queda signat i l’informe surt sol.</p>
+      </div>
+      <div class="reproductor" id="reproductor">
+        <video controls preload="none" playsinline poster="../assets/video/rida-appcc-portada-1920.jpg" width="1920" height="1080" aria-label="Vídeo: RIDA APPCC funcionant en una planta de sucs">
+          <source src="../assets/video/rida-appcc-1080p.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Reprodueix el vídeo de RIDA APPCC, 1 minut i 39 segons"><span class="boton"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"></path></svg></span><span class="dur">Mira el vídeo · 1:39</span></button>
+      </div>
+      <ol class="capitulos" aria-label="Salta a una part del vídeo">
+        <li><button type="button" data-t="3.5" data-corto="Ordre"><span>0:03</span>Es crea l’ordre de producció</button></li>
+        <li><button type="button" data-t="20.5" data-corto="A planta"><span>0:20</span>L’ordre arriba a planta</button></li>
+        <li><button type="button" data-t="25.8" data-corto="Controls"><span>0:26</span>Els controls de cada fase</button></li>
+        <li><button type="button" data-t="33.5" data-corto="Signat"><span>0:33</span>Cada registre, signat i traçat</button></li>
+        <li><button type="button" data-t="62.5" data-corto="Tancament"><span>1:02</span>Es tanca l’ordre</button></li>
+        <li><button type="button" data-t="81.5" data-corto="Oficina"><span>1:21</span>Oficina i Qualitat, connectades</button></li>
+        <li><button type="button" data-t="87.5" data-corto="Informe"><span>1:27</span>L’informe APPCC, sol</button></li>
+      </ol>
+    </div>
+    <div class="galeria rev">
+      <figure><img src="../assets/fotos/planta-pantalla-700.jpg" srcset="../assets/fotos/planta-pantalla-700.jpg 700w, ../assets/fotos/planta-pantalla-1300.jpg 1300w" sizes="(max-width:700px) 100vw, 380px" width="1300" height="975" loading="lazy" alt="Mà amb guant marcant un control a la pantalla de RIDA APPCC a planta"><figcaption><b>A planta.</b> Cada control es marca a la pantalla, amb guants, i queda signat amb el PIN de qui el fa.</figcaption></figure>
+      <figure><img src="../assets/fotos/planta-etiqueta-700.jpg" srcset="../assets/fotos/planta-etiqueta-700.jpg 700w, ../assets/fotos/planta-etiqueta-1300.jpg 1300w" sizes="(max-width:700px) 100vw, 380px" width="1300" height="975" loading="lazy" alt="Operari recollint l’etiqueta del lot acabada d’imprimir al costat de la pantalla d’APPCC"><figcaption><b>En tancar l’ordre.</b> L’etiqueta del lot s’imprimeix des de la mateixa ordre.</figcaption></figure>
+      <figure><img src="../assets/fotos/planta-caja-700.jpg" srcset="../assets/fotos/planta-caja-700.jpg 700w, ../assets/fotos/planta-caja-1300.jpg 1300w" sizes="(max-width:700px) 100vw, 380px" width="1300" height="975" loading="lazy" alt="Mà amb guant posant una ampolla de suc verd a la seva caixa"><figcaption><b>Fins a la caixa.</b> El que surt de planta queda lligat a la seva ordre i al seu lot.</figcaption></figure>
+    </div>
+    <div class="medida rev una">
+      <div class="rejilla"></div>
+      <div>
+        <div class="eyebrow" style="color:var(--peach)">Fet a mida</div>
+        <h3>Se t’acut alguna cosa i <em>nosaltres la fem</em>: una app, una pantalla, un avís, un informe.</h3>
+        <p>Si el que necessites no existeix, el construïm sobre la nostra base i l’instaŀlem nosaltres. I si no se t’acut res, per això venim a veure’t.</p>
+      </div>
+      <div>
+        <div class="idea"><span>Una app per al teu equip</span><span>Un botó que ho faci tot</span><span>Un avís automàtic</span><span>Un informe que s’envia sol</span><span>Una pantalla a planta</span><span>Connectar dos programes</span><span>El que se t’acudeixi</span></div>
+        <a class="btn peach" style="margin-top:20px" href="#contacto" data-cristal="principal" data-cristal-propio="">Explica’ns la teva idea <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Els nostres compromisos</div>
+      <p class="cita">No venem màgia. <em>Muntem coses que funcionen el dilluns i continuen funcionant a l’agost.</em></p>
+    </div>
+    <div class="prin rev" data-cristal-compromisos="">
+      <article data-corto="Les dades són teves"><h3><span>01</span>Les teves dades són teves.</h3><p>Allotjades a la Unió Europea, amb còpies de seguretat. Ningú més no hi accedeix.</p></article>
+      <article data-corto="Si falla, treballes igual"><h3><span>02</span>Si el nostre sistema cau, tu continues treballant.</h3><p>L’ERP continua sent l’ERP i el correu, el correu. Traiem feina, no afegim dependència.</p></article>
+      <article data-corto="Tracte humà"><h3><span>03</span>Tracte humà, de principi a fi.</h3><p>Parles amb qui dissenya el sistema, l’instaŀla i el manté. Quan alguna cosa falla, ho arregla qui ho va fer.</p></article>
+      <article data-corto="La normativa, per davant"><h3><span>04</span>La normativa, per davant.</h3><p>Sanitat, protecció de dades i ciberseguretat des del disseny. Registres que no es poden alterar, pensats per al dia que vingui un inspector.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="precio" class="precio">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Quant costa</div>
+      <h2>Preu tancat després de la primera visita. <em>Sense sorpreses després.</em></h2>
+      <p class="intro">La visita és gratuïta i sense compromís. Després et donem un preu tancat per escrit, amb tot inclòs. No cal una gran inversió per començar: s’arrenca pel que més falta fa i s’amplia quan vulguis.</p>
+    </div>
+    <div class="claves rev"><span>Primera visita gratuïta</span><span>Sense permanència</span><span>Instaŀlació inclosa</span><span>Preu per escrit abans de començar</span></div>
+    <div class="precio-cta rev"><a class="btn peach" href="#contacto" data-cristal="principal" data-cristal-visita="">Demana la primera visita <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Preguntes que es fan i no es diuen</div>
+      <h2>El que ens pregunten quan ja hi ha confiança. <em>Millor contestar-ho abans.</em></h2>
+    </div>
+    <div class="acordeon rev" data-cristal-preguntas="">
+      <details><summary>I si no entenc d’ordinadors?</summary><div class="r">Millor. Una pantalla, botons grans i el just. <b>Si cal un manual, ho hem fet malament.</b></div></details>
+      <details><summary>Quant triga la posada en marxa?</summary><div class="r"><b>La primera part funciona en setmanes, no en mesos.</b> Comencem pel que més falta fa i ampliem per etapes, sense aturar el negoci.</div></details>
+      <details><summary>Què passa si alguna cosa s’espatlla?</summary><div class="r">Ens truques i ho arregla <b>qui ho va fer</b>. I si el nostre sistema cau, tu continues treballant amb els teus programes de sempre.</div></details>
+      <details><summary>Puc deixar-ho quan vulgui?</summary><div class="r">Sí. <b>Sense permanència.</b> Les teves dades són teves i te les emportes en Excel o PDF.</div></details>
+      <details><summary>He de canviar els programes que ja faig servir?</summary><div class="r">No. <b>Ens connectem al que ja tens</b>: el teu programa de gestió, el teu correu, el teu Excel.</div></details>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contacto una">
+  <div class="rejilla"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Contacte</div>
+      <h2>Explica’ns com treballeu. <em style="color:var(--peach)">Nosaltres et diem què es pot fer sol.</em></h2>
+      <p class="intro">No cal que sàpigues què vols: <b>ens ho expliques com ho explicaries a un amic</b> i nosaltres venim a veure-ho. Qui et contesta és qui dissenyarà i instaŀlarà el sistema.</p>
+      <div class="vias">
+        <a class="btn wa" data-cristal="whatsapp" data-cristal-clases="via-wa w-full! justify-start!" data-cristal-etiqueta="flex flex-1 items-center gap-2.5" href="https://wa.me/34615492739?text=Hola%2C%20vull%20que%20vegeu%20com%20treballem" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.8.5a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"></path></svg>Escriu-nos per WhatsApp<small>Gerard</small></a>
+        <div class="tels">
+          <a class="btn tel" data-cristal="claro" data-cristal-clases="via-tel h-auto! min-h-[64px] py-3.5! px-[18px]! w-full! justify-start!" data-cristal-etiqueta="flex flex-col items-start gap-0.5" href="tel:+34675539201"><small>Truca a Marc Casas</small><span>+34 675 539 201</span></a>
+          <a class="btn tel" data-cristal="claro" data-cristal-clases="via-tel h-auto! min-h-[64px] py-3.5! px-[18px]! w-full! justify-start!" data-cristal-etiqueta="flex flex-col items-start gap-0.5" href="tel:+34615492739"><small>Truca a Gerard Pérez</small><span>+34 615 492 739</span></a>
+        </div>
+        <p class="correo">O per correu: <a href="mailto:gerencia@ridasystems.com">gerencia@ridasystems.com</a> · Treballem a tot Espanya · Primera visita sense compromís</p>
+      </div>
+    </div>
+    <!-- FORMULARIO: cambiar https://ridasystems.com/api/contacto por la URL del receptor propio de RIDA (POST; campos: nombre, telefono, mensaje, privacidad, _gotcha). Mientras tenga corchetes, el formulario se oculta solo y el contacto pasa a una columna. -->
+    <form class="form pendiente" id="form" data-cristal-formulario="" action="https://ridasystems.com/api/contacto" method="POST" data-action="https://ridasystems.com/api/contacto">
+      <h3>Prefereixes que et truquem nosaltres?</h3>
+      <p class="sub">Deixa’ns el teu telèfon i una frase. Et truquem el mateix dia.</p>
+      <label for="f-nombre">Nom</label>
+      <input id="f-nombre" name="nombre" type="text" autocomplete="name" required="" placeholder="El teu nom">
+      <label for="f-tel">Telèfon</label>
+      <input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="6xx xxx xxx">
+      <label for="f-msg">Explica’ns com treballeu</label>
+      <textarea id="f-msg" name="mensaje" placeholder="P. ex.: tenim dues cambres i portem els registres en paper…"></textarea>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <label class="priv"><input type="checkbox" name="privacidad" required=""><span>He llegit la informació de privacitat. Farem servir les teves dades només per respondre’t. Responsable: RIDA Technology, S.L. Pots demanar-ne l’esborrament al mateix correu.</span></label>
+      <button class="btn peach" type="submit" data-cristal="principal" data-cristal-clases="w-full!">Envia el missatge <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+      <div class="ok" role="status">Rebut. Et truquem avui mateix.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img class="logo-pie" src="../assets/img/d7ed77c4.png" alt="RIDA Technology" width="120" height="56">
+      <b>RIDA TECHNOLOGY, S.L.</b><br>
+      <span class="mono">NIF B93952349</span> · Domicili social: Calle Duque de Sesto 30, 1.º A · 28009 Madrid<br>
+      Inscrita al Registre Mercantil de Madrid, full M-895751<br>
+      <a href="mailto:gerencia@ridasystems.com">gerencia@ridasystems.com</a> · <a href="tel:+34615492739">+34 615 492 739</a>
+    </div>
+    <div>
+      <b>Avís legal i privacitat</b><br>
+      Aquesta web és informativa. No fa servir galetes, ni analítica, ni cap rastrejador: no recollim cap dada de qui la visita. Si ens escrius o emplenes el formulari, les teves dades només es fan servir per respondre’t (responsable: RIDA TECHNOLOGY, S.L.; pots demanar-ne l’esborrament a gerencia@ridasystems.com). Si ens escrius per WhatsApp, s’hi apliquen també les condicions de WhatsApp.<br>
+      © 2026 RIDA Technology, S.L.
+    </div>
+  </div>
+</footer>
+
+<a id="wa-flot" data-cristal="whatsapp" data-cristal-clases="fixed! right-[12px] bottom-[14px] z-[25] size-[52px]! p-0! min-[821px]:hidden! [&_svg]:size-[27px]! shadow-[0_12px_30px_-10px_rgba(0,0,0,.4)]" href="https://wa.me/34615492739?text=Hola%2C%20vull%20que%20vegeu%20com%20treballem" target="_blank" rel="noopener" aria-label="Escriu-nos per WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.8.5a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"></path></svg></a>
+
+<script src="../assets/js/c908d435.js" defer=""></script>
+<script src="../assets/js/video.js" defer=""></script>
+<script src="../assets/cristal/cristal.js" defer=""></script>
+
+
+</body></html>
