@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIDA Technology · Que el trabajo salga bien, siempre</title>
+<meta name="description" content="Sistemas para negocios con más trabajo que manos: sensores, autocontrol APPCC y avisos por WhatsApp. Para que salga bien, sin errores. Hablas con ingenieros.">
+<link rel="canonical" href="https://ridasystems.com/">
+<meta name="theme-color" content="#0F3D52">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://ridasystems.com/">
+<meta property="og:site_name" content="RIDA Technology">
+<meta property="og:title" content="RIDA Technology · Que el trabajo salga bien, siempre">
+<meta property="og:description" content="Tu negocio funciona. Pero hay cosas que aún dependen de que alguien se acuerde. Nosotros hacemos que no dependan de nadie.">
+<meta property="og:image" content="https://ridasystems.com/img/og-rida.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RIDA Technology">
+<meta name="twitter:description" content="Sistemas para negocios que tienen más trabajo que manos. Sin errores, sin malentendidos.">
+<meta name="twitter:image" content="https://ridasystems.com/img/og-rida.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/f01e8be6.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/4a37a178.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/4dd5018d.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/1d92d362.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/d214ff77.png">
+<link rel="alternate" hreflang="es" href="https://ridasystems.com/">
+<link rel="alternate" hreflang="ca" href="https://ridasystems.com/ca/">
+<link rel="alternate" hreflang="x-default" href="https://ridasystems.com/">
+<style>@font-face{font-family:'Switzer';src:url("assets/fonts/5783003f.woff2") format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("assets/fonts/3b46ffa6.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("assets/fonts/2f6420c3.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("assets/fonts/bf56568c.woff2") format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Switzer';src:url("assets/fonts/1aff464b.woff2") format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url("assets/fonts/60f17268.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';src:url("assets/fonts/d76dc419.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';src:url("assets/fonts/a4d36840.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';src:url("assets/fonts/0131763a.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Mono';src:url("assets/fonts/0f9d9ac8.woff2") format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';src:url("assets/fonts/9c670d0d.woff2") format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<style>/* Orden de capas: la web primero; el cristal (assets/cristal) encima, solo en sus piezas. «islas» es la
+   maquetación de lo que pone el cristal (Web-cristal/src/cristal/islas.css): va justo después de la web. */
+@layer properties, sitio, islas, theme, base, components, utilities;
+@layer sitio{
+/* RIDA Technology · ridasystems.com · estilos */
+:root{--petrol:#0F3D52;--deep:#0A2D3D;--soft:#1A5973;--mist:#D9E3E8;--peach:#E8A87C;--peach-deep:#C9774A;--peach-text:#A85F36;--pmist:#F7E5D5;--cream:#FAF7F2;--s50:#F2EEE5;--s100:#E5DFD3;--s300:#A8A091;--s500:#6E6759;--s700:#3D3933;--s900:#1A1816;--ok:#3B7A57;--err:#B0353D;--sans:'Switzer','Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--hair:1px solid rgba(15,61,82,.12);--w:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--s900);background:var(--cream);line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--petrol);text-decoration:none}
+a:hover{color:var(--peach-text)}
+:focus-visible{outline:2px solid var(--peach);outline-offset:3px;border-radius:4px}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.025em;color:var(--petrol);font-weight:700}
+p{margin:0}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.saltar{position:absolute;left:-999px;top:8px;z-index:100;background:var(--petrol);color:var(--cream);padding:10px 16px;border-radius:8px;font-weight:600}
+.saltar:focus{left:8px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--peach-text);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--peach);animation:led 2.6s ease-out infinite}
+@keyframes led{0%{box-shadow:0 0 0 0 rgba(232,168,124,.55)}70%{box-shadow:0 0 0 9px rgba(232,168,124,0)}100%{box-shadow:0 0 0 0 rgba(232,168,124,0)}}
+.marcas{display:inline-flex;flex-direction:column;gap:5px;vertical-align:middle}
+.marcas i{display:block;width:8px;height:8px;border-radius:50%;background:var(--peach)}
+.marcas i:last-child{background:none;border:1.5px solid var(--peach);width:8px;height:8px;box-sizing:border-box}
+.hueco{border:1.5px dashed var(--s300);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--s500);font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;padding:12px;background:var(--s50);line-height:1.5}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--peach);width:0;z-index:30}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.72);-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);border-bottom:var(--hair)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:block;color:var(--petrol)}
+.logo img{height:52px;width:auto;display:block}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;font-size:15.5px;font-weight:600;align-items:center}
+nav ul a{color:var(--s700);position:relative;padding:6px 0;white-space:nowrap}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--peach);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav ul a:hover::after{transform:scaleX(1)}
+nav ul .cta{background:var(--petrol);color:var(--cream);padding:10px 16px;border-radius:8px}
+nav ul .cta::after,nav ul a[data-glass-host]::after{display:none}
+nav ul .cta:hover{background:var(--soft);color:var(--cream)}
+.idioma{display:flex;gap:2px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;border:var(--hair);border-radius:6px;padding:2px}
+.idioma a{padding:4px 8px;border-radius:4px;color:var(--s500)}
+.idioma a::after{display:none}
+.idioma a[aria-current]{background:var(--petrol);color:var(--cream)}
+#menu{display:none;background:none;border:1px solid rgba(15,61,82,.2);border-radius:8px;width:46px;height:46px;padding:0;cursor:pointer;color:var(--petrol);place-items:center}
+#menu svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+#menu svg path{transition:transform .25s,opacity .2s;transform-origin:center}
+nav.abierto #menu .a{transform:translateY(6px) rotate(45deg)}nav.abierto #menu .b{opacity:0}nav.abierto #menu .c{transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1000px){nav .wrap{height:66px}.logo img{height:42px}#menu{display:grid}nav ul{position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;gap:0;background:var(--cream);border-bottom:var(--hair);padding:6px 28px 14px;font-size:17px;display:none;box-shadow:0 20px 40px -24px rgba(15,61,82,.35)}nav.abierto ul{display:flex}nav ul li{border-top:var(--hair)}nav ul a{display:block;padding:15px 0}nav ul a::after{display:none}nav ul .cta{margin-top:10px;text-align:center;padding:14px 16px}nav ul li.li-idioma{display:flex;justify-content:flex-start;padding:12px 0}.idioma a{padding:6px 12px}}
+/* hero */
+.hero{background:var(--petrol);color:var(--cream);padding:84px 0 70px;position:relative;overflow:hidden}
+.rejilla{position:absolute;inset:0;background-image:linear-gradient(rgba(250,247,242,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(250,247,242,.055) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(110% 80% at 70% 20%,#000 30%,transparent 78%);mask-image:radial-gradient(110% 80% at 70% 20%,#000 30%,transparent 78%);pointer-events:none}
+.barrido{position:absolute;inset:0;background:linear-gradient(100deg,transparent 42%,rgba(232,168,124,.09) 50%,transparent 58%);animation:barrido 9s linear infinite;pointer-events:none}
+@keyframes barrido{0%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .eyebrow{color:var(--peach)}
+.hero h1{color:var(--cream);font-size:clamp(38px,5vw,60px);margin-bottom:22px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--peach)}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);color:rgba(250,247,242,.84);margin-bottom:34px;text-wrap:pretty;max-width:34em}
+.acciones{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:8px;font-weight:700;font-size:17px;transition:transform .18s,background .18s,box-shadow .18s;border:0;cursor:pointer;font-family:var(--sans);line-height:1.2}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{transition:transform .22s;flex:none}
+.btn:hover svg{transform:translateX(4px)}
+.btn.peach{background:var(--peach);color:var(--deep)}
+.btn.peach:hover{background:#EDB48E;color:var(--deep);box-shadow:0 10px 26px -12px rgba(232,168,124,.8)}
+.btn.ghost{color:var(--cream);border:1px solid rgba(250,247,242,.32)}
+.btn.ghost:hover{border-color:var(--cream);color:var(--cream)}
+.btn.wa{background:#25D366;color:#0B3D22}
+.btn.wa:hover{background:#3BE07A;color:#0B3D22}
+.btn.wa:hover svg,.btn.tel:hover svg{transform:none}
+.btn.tel{background:rgba(250,247,242,.1);color:var(--cream);border:1px solid rgba(250,247,242,.3)}
+.btn.tel:hover{background:rgba(250,247,242,.16);color:var(--cream)}
+.hero .nota{margin-top:26px;font-size:15px;color:rgba(250,247,242,.62);display:flex;gap:10px;align-items:center}
+.hero .nota b{color:var(--cream);font-weight:600}
+@media(max-width:1020px){.hero .wrap{grid-template-columns:1fr;gap:44px}}
+.esquema{width:100%;height:auto;overflow:visible}
+.esquema .caja{fill:rgba(250,247,242,.045);stroke:rgba(250,247,242,.22)}
+.esquema .rot{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;fill:rgba(250,247,242,.5)}
+.esquema .tit{font-family:var(--sans);font-size:14px;font-weight:600;fill:var(--cream)}
+.esquema .dato{font-family:var(--mono);font-size:15px;fill:var(--peach)}
+.esquema .cable{fill:none;stroke:rgba(250,247,242,.3);stroke-width:1.4;stroke-dasharray:5 5;animation:flujo 1.4s linear infinite}
+@keyframes flujo{to{stroke-dashoffset:-20}}
+.esquema .viaja{fill:var(--peach)}
+.esquema .anillo{transform-origin:280px 210px;animation:gira 14s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.esquema .ping{transform-origin:160px 74px;animation:ping 3s ease-out infinite}
+.esquema .ping2{animation-delay:1s}
+@keyframes ping{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.parpa{animation:parpa 1.8s steps(1) infinite}
+@keyframes parpa{0%,55%{opacity:1}56%,100%{opacity:.25}}
+/* prueba social */
+.prueba{background:#fff;border-bottom:var(--hair);padding:40px 0}
+.prueba .wrap{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:40px;align-items:center}
+@media(max-width:960px){.prueba .wrap{grid-template-columns:1fr;gap:28px}}
+.logos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.logos .hueco{height:56px;font-size:10px;padding:6px}
+.cita-cli{border-left:2px solid var(--peach);padding-left:20px}
+.cita-cli p{font-size:18px;font-weight:500;color:var(--petrol);line-height:1.4;text-wrap:pretty}
+.cita-cli small{display:block;margin-top:8px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--s500)}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cifras div{text-align:center}
+.cifras b{display:block;font-family:var(--mono);font-weight:500;font-size:clamp(22px,2.4vw,30px);color:var(--petrol);letter-spacing:-.02em;line-height:1.1}
+.cifras span{font-size:12.5px;color:var(--s500);display:block;margin-top:4px;line-height:1.4}
+/* secciones */
+section{padding:100px 0}
+section h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:20px;text-wrap:balance}
+section h2 em{font-style:normal;color:var(--peach-deep)}
+.intro{font-size:18.5px;color:var(--s500);max-width:66ch;margin-bottom:50px;text-wrap:pretty}
+.intro b{color:var(--petrol);font-weight:600}
+/* ¿te suena? */
+.suena{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:960px){.suena{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.suena{grid-template-columns:1fr}}
+.caso{background:#fff;border:var(--hair);border-radius:14px;padding:26px 26px 24px;display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:16px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.caso:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(15,61,82,.45)}
+.caso .sector{position:absolute;top:18px;right:20px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--s500);background:var(--s50);padding:4px 8px;border-radius:4px}
+.caso .hoy{font-size:17.5px;font-weight:600;color:var(--s900);line-height:1.4;text-wrap:pretty;padding-right:70px}
+.caso .hoy small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--err);margin-bottom:8px;font-weight:500}
+.caso .fl{display:flex;align-items:center;gap:8px}
+.caso .fl svg{width:30px;height:16px;overflow:visible}
+.caso .fl svg path{stroke:var(--peach-deep);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .9s ease .2s}
+.caso.on .fl svg path{stroke-dashoffset:0}
+.caso .fl span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ok)}
+.caso .con{font-size:16px;color:var(--s700);line-height:1.5;text-wrap:pretty;border-top:var(--hair);padding-top:14px}
+.caso .con b{color:var(--petrol);font-weight:600}
+/* nosotros vemos */
+.vemos{background:#fff;border-top:var(--hair);border-bottom:var(--hair)}
+.vemos .dos{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.vemos .dos{grid-template-columns:1fr;gap:36px}}
+.vemos p.g{font-size:19px;color:var(--s700);text-wrap:pretty;margin-bottom:18px}
+.vemos p.g b{color:var(--petrol);font-weight:600}
+.pasos{position:relative;display:grid;gap:0}
+.paso{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:16px 0;position:relative}
+.paso .n{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--petrol);display:grid;place-items:center;font-family:var(--mono);font-size:13px;color:var(--petrol);background:#fff;position:relative;z-index:1;transition:background .4s,color .4s}
+.paso.on .n{background:var(--petrol);color:var(--cream)}
+.paso:not(:last-child)::before{content:"";position:absolute;left:21px;top:60px;bottom:-16px;width:1.5px;background:var(--s100)}
+.paso:not(:last-child)::after{content:"";position:absolute;left:21px;top:60px;height:0;width:1.5px;background:var(--peach);transition:height .6s ease .15s}
+.paso.on:not(:last-child)::after{height:calc(100% - 44px)}
+.paso b{display:block;color:var(--petrol);font-size:18px;margin-bottom:3px}
+.paso span{font-size:15.5px;color:var(--s500);text-wrap:pretty}
+.paso .q{display:inline-block;margin-top:8px;font-style:italic;color:var(--peach-text);font-size:15px}
+/* productos */
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:960px){.prods{grid-template-columns:1fr}}
+.prod{background:#fff;border:var(--hair);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:subgrid;grid-row:span 5;transition:transform .25s,box-shadow .25s,border-color .25s}
+.prod:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(15,61,82,.45);border-color:rgba(15,61,82,.22)}
+.visual{height:184px;background:var(--petrol);position:relative;overflow:hidden}
+.visual svg{position:absolute;inset:0;width:100%;height:100%}
+.prod .cuerpo{padding:24px 24px 26px;display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:12px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ok);display:flex;align-items:center;gap:7px}
+.tag.pronto{color:var(--peach-text)}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:led 2.4s ease-out infinite}
+.prod h3{font-size:22px}
+.prod h3.con-icono{display:flex;align-items:center;gap:12px}
+.prod h3.con-icono img{width:40px;height:40px;border-radius:22.37%;flex:none;box-shadow:0 6px 14px -8px rgba(10,45,61,.5)}
+.prod p{color:var(--s700);font-size:16px;flex:1;text-wrap:pretty}
+.para{font-size:14px;color:var(--s500);border-top:var(--hair);padding-top:13px}
+.para b{color:var(--petrol);font-weight:600}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+@media(max-width:700px){.galeria{grid-template-columns:1fr}}
+.galeria .hueco,.galeria img{aspect-ratio:4/3;width:100%;border-radius:12px;object-fit:cover;display:block}
+/* medida */
+.medida{margin-top:24px;background:var(--petrol);color:var(--cream);border-radius:14px;padding:40px 42px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;overflow:hidden}
+.medida .rejilla{background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 120% at 88% 50%,#000 10%,transparent 72%);mask-image:radial-gradient(70% 120% at 88% 50%,#000 10%,transparent 72%)}
+.medida>*{position:relative}
+.medida h3{color:var(--cream);font-size:clamp(23px,2.5vw,31px);margin-bottom:12px;text-wrap:balance}
+.medida h3 em{font-style:normal;color:var(--peach)}
+.medida p{color:rgba(250,247,242,.78);font-size:16.5px;text-wrap:pretty}
+.medida .idea{display:flex;flex-wrap:wrap;gap:9px}
+.medida .idea span{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(250,247,242,.8);border:1px solid rgba(250,247,242,.24);border-radius:999px;padding:7px 13px;animation:flota 6s ease-in-out infinite}
+.medida .idea span:nth-child(2n){animation-delay:.8s}.medida .idea span:nth-child(3n){animation-delay:1.6s}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.medida .idea span:hover{border-color:var(--peach);color:var(--peach)}
+@media(max-width:820px){.medida{grid-template-columns:1fr;gap:26px;padding:30px 26px}}
+/* compromisos */
+.cita{font-size:clamp(23px,2.9vw,32px);font-weight:600;color:var(--petrol);letter-spacing:-.025em;line-height:1.25;margin:0 0 42px;text-wrap:balance}
+.cita em{font-style:normal;color:var(--peach-deep)}
+.prin{display:grid;grid-template-columns:repeat(2,1fr);border:var(--hair);border-radius:14px;overflow:hidden;background:#fff}
+.prin article{padding:30px;border-bottom:var(--hair);position:relative;transition:background .22s}
+.prin article::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--peach);transform:scaleY(0);transform-origin:top;transition:transform .3s}
+.prin article:hover{background:var(--cream)}
+.prin article:hover::before{transform:scaleY(1)}
+.prin article:nth-child(odd){border-right:var(--hair)}
+.prin article:nth-last-child(-n+2){border-bottom:none}
+.prin h3{font-size:19px;margin-bottom:9px;display:flex;gap:12px;align-items:baseline}
+.prin h3 span{font-family:var(--mono);font-size:12px;color:var(--peach-text);letter-spacing:.1em}
+.prin p{color:var(--s700);font-size:15.5px;text-wrap:pretty}
+@media(max-width:700px){.prin{grid-template-columns:1fr}.prin article:nth-child(odd){border-right:none}.prin article:nth-last-child(2){border-bottom:var(--hair)}}
+/* faq */
+.faq{background:#fff;border-top:var(--hair);border-bottom:var(--hair)}
+.acordeon{max-width:820px;display:grid;border:var(--hair);border-radius:14px;overflow:hidden;background:var(--cream)}
+.acordeon details{border-bottom:var(--hair)}
+.acordeon details:last-child{border-bottom:none}
+.acordeon summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:600;font-size:18px;color:var(--petrol);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.acordeon summary::-webkit-details-marker{display:none}
+.acordeon summary::after{content:"";width:12px;height:12px;border-right:2px solid var(--peach-deep);border-bottom:2px solid var(--peach-deep);transform:rotate(45deg);flex:none;transition:transform .25s;margin-right:4px}
+.acordeon details[open] summary::after{transform:rotate(-135deg)}
+.acordeon details[open] summary{background:#fff}
+.acordeon .r{padding:0 24px 22px;font-size:16.5px;color:var(--s700);text-wrap:pretty;background:#fff}
+.acordeon .r b{color:var(--petrol);font-weight:600}
+/* precio */
+.precio .tabla{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}
+@media(max-width:820px){.precio .tabla{grid-template-columns:1fr}}
+.precio .fila{background:#fff;border:var(--hair);border-radius:14px;padding:24px}
+.precio .fila b{display:block;color:var(--petrol);font-size:18px;margin-bottom:6px}
+.precio .fila em{display:block;font-style:normal;font-family:var(--mono);font-size:15px;color:var(--peach-text);margin:8px 0}
+.precio .fila span{font-size:15px;color:var(--s500)}
+.precio .claves{display:flex;gap:26px;flex-wrap:wrap;font-weight:600;color:var(--petrol);font-size:16.5px}
+.precio .claves span{display:flex;gap:9px;align-items:center}
+.precio .claves span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--peach)}
+.precio .precio-cta{margin-top:30px}
+/* quienes */
+.equipo{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+@media(max-width:840px){.equipo{grid-template-columns:1fr;gap:34px}}
+.equipo p{color:var(--s700);margin-bottom:16px;text-wrap:pretty}
+.socios{display:grid;gap:14px}
+.socio{background:#fff;border:var(--hair);border-radius:12px;padding:18px 20px;display:flex;gap:16px;align-items:center;transition:transform .2s}
+.socio:hover{transform:translateX(4px)}
+.socio .foto{width:72px;height:72px;border-radius:50%;flex:none;object-fit:cover;display:block}
+.socio .hueco.foto{font-size:9px;padding:4px;border-radius:50%}
+.socio b{display:block;color:var(--petrol);font-size:16.5px}
+.socio span{font-size:14px;color:var(--s500);display:block}
+.socio a{font-family:var(--mono);font-size:13px;color:var(--petrol);display:inline-block;margin-top:4px}
+/* contacto */
+.contacto{background:var(--petrol);color:var(--cream);position:relative;overflow:hidden}
+.contacto .rejilla{-webkit-mask-image:radial-gradient(80% 90% at 85% 50%,#000 10%,transparent 70%);mask-image:radial-gradient(80% 90% at 85% 50%,#000 10%,transparent 70%)}
+.contacto .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+@media(max-width:900px){.contacto .wrap{grid-template-columns:1fr;gap:40px}}
+.contacto h2{color:var(--cream)}
+.contacto .eyebrow{color:var(--peach)}
+.contacto .intro{color:rgba(250,247,242,.78);margin-bottom:28px}
+.contacto .intro b{color:var(--cream)}
+.vias{display:grid;gap:12px}
+.vias .btn{justify-content:flex-start;width:100%;font-size:17px}
+.vias .btn small{font-weight:500;opacity:.8;margin-left:auto;font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+.tels{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.tels{grid-template-columns:1fr}}
+.tels .btn{flex-direction:column;align-items:flex-start;gap:2px;padding:14px 18px}
+.tels .btn small{margin:0;opacity:.75;font-size:12.5px;font-family:var(--sans);letter-spacing:0}
+.tels .btn span{font-family:var(--mono);font-weight:500;font-size:17px}
+.vias .correo{font-size:15px;color:rgba(250,247,242,.7);margin-top:6px}
+.vias .correo a{color:var(--cream);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(250,247,242,.35)}
+.vias .correo a:hover{color:var(--peach)}
+.form{background:rgba(250,247,242,.06);border:1px solid rgba(250,247,242,.18);border-radius:14px;padding:28px}
+.form h3{color:var(--cream);font-size:20px;margin-bottom:6px}
+.form .sub{color:rgba(250,247,242,.7);font-size:15px;margin-bottom:20px}
+.form label{display:block;font-size:14px;color:rgba(250,247,242,.8);margin-bottom:6px;font-weight:600}
+.form input:not([data-glass-host] *),.form textarea{width:100%;background:rgba(250,247,242,.08);border:1px solid rgba(250,247,242,.25);border-radius:8px;color:var(--cream);font:inherit;font-size:16px;padding:12px 14px;margin-bottom:16px}
+.form input:not([data-glass-host] *)::placeholder,.form textarea::placeholder{color:rgba(250,247,242,.4)}
+.form input:not([data-glass-host] *):focus,.form textarea:focus{outline:2px solid var(--peach);outline-offset:0;border-color:transparent}
+.form textarea{min-height:110px;resize:vertical}
+.form .priv{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:rgba(250,247,242,.7);margin-bottom:18px;line-height:1.5}
+.form .priv input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--peach)}
+.form .btn{width:100%;justify-content:center}
+.form .ok{display:none;padding:14px;border-radius:8px;background:rgba(59,122,87,.25);border:1px solid rgba(59,122,87,.6);color:var(--cream);font-size:15px;margin-top:12px}
+.form.enviado .ok{display:block}
+/* wa flotante */
+#wa-flot{position:fixed;right:18px;bottom:18px;z-index:25;width:58px;height:58px;border-radius:50%;background:#25D366;display:none;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.4)}
+#wa-flot svg{width:30px;height:30px}
+@media(max-width:820px){#wa-flot{display:grid}}
+/* footer */
+footer{padding:40px 0 100px;font-size:13px;color:var(--s500);line-height:1.75}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+@media(max-width:720px){footer .wrap{grid-template-columns:1fr;gap:22px}}
+@media(min-width:821px){footer{padding-bottom:46px}}
+footer b{color:var(--s700);font-weight:600}
+footer .mono{font-family:var(--mono);font-size:12px}
+footer .logo-pie{display:block;height:52px;width:auto;margin-bottom:14px}
+/* revelado */
+.js .rev{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rev.on{opacity:1;transform:none}
+.rev.d1{transition-delay:.09s}.rev.d2{transition-delay:.18s}.rev.d3{transition-delay:.27s}.rev.d4{transition-delay:.36s}.rev.d5{transition-delay:.45s}
+@media(max-width:640px){body{font-size:17px}section{padding:64px 0}.hero{padding:52px 0 48px}.hero p.lead{font-size:17.5px}.btn{padding:15px 20px;font-size:16px;width:100%;justify-content:center}.acciones{flex-direction:column}.intro{margin-bottom:34px;font-size:17px}.hero .nota{font-size:14px;align-items:flex-start}.prod .cuerpo{padding:20px}.caso{padding:22px 20px 20px}.medida h3{font-size:23px}.cita{margin-bottom:28px}.prin article{padding:24px 20px}.pilar{padding:24px 20px}.form{padding:22px 18px}.cifras{grid-template-columns:repeat(3,1fr);gap:8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}.caso .fl svg path{stroke-dashoffset:0}.paso::after{height:calc(100% - 44px)!important}}
+
+.pendiente{display:none!important}
+/* cambios 05/09 */
+.fila-fija{background:var(--deep);color:rgba(250,247,242,.72);padding:16px 0}
+.fila-fija .wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 0;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.fila-fija span{padding:0 18px;position:relative}
+.fila-fija span+span::before{content:"·";position:absolute;left:-4px;color:var(--peach)}
+@media(max-width:700px){.fila-fija .wrap{flex-direction:column;gap:8px}.fila-fija span+span::before{display:none}}
+#quien,#como,.faq{background:#fff;border-top:var(--hair);border-bottom:var(--hair)}
+#precio{background:var(--cream);border:0}
+.acordeon{background:var(--cream)}
+.acordeon details[open] summary,.acordeon .r{background:#fff}
+.medida.una{grid-template-columns:1fr;gap:22px}
+.medida.una .idea{margin-top:4px}
+.contacto.una .wrap{grid-template-columns:1fr}
+.contacto.una .vias{max-width:640px}
+.socio img.foto{border:2px solid var(--pmist)}
+
+/* visual SmartLayer: un documento cae y se convierte en estrato */
+.sl-doc{animation:sl-cae 5.2s cubic-bezier(.4,0,.2,1) infinite;transform-origin:0 0}
+@keyframes sl-cae{0%{transform:translateY(-30px);opacity:0}12%{opacity:1;transform:translateY(-14px)}48%{transform:translateY(58px) scaleY(1);opacity:1}56%{transform:translateY(64px) scaleY(.08);opacity:.9}62%,100%{transform:translateY(64px) scaleY(.08);opacity:0}}
+.sl-c1{animation:sl-flash 5.2s ease-out infinite}
+@keyframes sl-flash{0%,54%{filter:none}58%{filter:drop-shadow(0 0 6px rgba(232,168,124,.9))}75%,100%{filter:none}}
+.sl-c2,.sl-c3{animation:sl-asienta 5.2s ease-in-out infinite}
+@keyframes sl-asienta{0%,56%{transform:translateY(0)}64%{transform:translateY(3px)}80%,100%{transform:translateY(0)}}
+.sl-punto{animation:none}
+
+.sl-tipos text{animation:sl-tipo 5.2s ease-in-out infinite}
+.sl-tipos text:nth-child(2){animation-delay:.3s}.sl-tipos text:nth-child(3){animation-delay:.6s}.sl-tipos text:nth-child(4){animation-delay:.9s}.sl-tipos text:nth-child(5){animation-delay:1.2s}.sl-tipos text:nth-child(6){animation-delay:1.5s}
+@keyframes sl-tipo{0%,100%{opacity:.35}50%{opacity:.9}}
+
+/* fotos y vídeo de la sesión con Dalgo Studio (12/2026) */
+.hero .nota .caras{display:flex;flex:none}
+.hero .nota .caras img{width:38px;height:38px;border-radius:50%;border:2px solid var(--cream);display:block;object-fit:cover;background:var(--deep)}
+.hero .nota .caras img+img{margin-left:-11px}
+.enlace-video{font-weight:600;white-space:nowrap;border-bottom:1.5px solid var(--peach);padding-bottom:1px}
+/* socios con retrato */
+.socios{grid-template-columns:1fr 1fr;gap:16px}
+.socio{flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.socio:hover{transform:translateY(-4px)}
+.socio img.foto{width:100%;height:auto;aspect-ratio:4/5;border-radius:0;border:0;object-fit:cover;background:var(--deep)}
+.socio .datos{padding:14px 16px 16px}
+@media(max-width:420px){.socios{gap:10px}.socio .datos{padding:12px 12px 14px}.socio span{font-size:13px}.socio b{font-size:15.5px}.socio a{font-size:12px}}
+/* galería en planta */
+.galeria figure{margin:0}
+.galeria figure img{height:auto}
+.galeria figcaption{margin-top:12px;font-size:15px;color:var(--s500);line-height:1.5;text-wrap:pretty}
+.galeria figcaption b{color:var(--petrol);font-weight:600}
+/* vídeo de RIDA APPCC */
+.video{margin-top:24px;background:var(--deep);color:var(--cream);border-radius:14px;padding:36px 36px 30px;position:relative;overflow:hidden;scroll-margin-top:96px}
+.video .rejilla{background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 70% at 90% 0%,#000 10%,transparent 72%);mask-image:radial-gradient(70% 70% at 90% 0%,#000 10%,transparent 72%)}
+.video>*{position:relative}
+.video-cab{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:end;margin-bottom:26px}
+.video-cab .eyebrow{color:var(--peach);margin-bottom:12px}
+.video-cab h3{color:var(--cream);font-size:clamp(23px,2.5vw,31px);text-wrap:balance}
+.video-cab h3 em{font-style:normal;color:var(--peach)}
+.video-cab p{color:rgba(250,247,242,.74);font-size:16px;text-wrap:pretty}
+.reproductor{position:relative;border-radius:10px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.reproductor video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.reproductor .play{display:none;position:absolute;inset:0;border:0;padding:0;margin:0;cursor:pointer;background:linear-gradient(180deg,rgba(10,45,61,0) 45%,rgba(10,45,61,.6));place-items:center;color:var(--deep);font-family:var(--sans)}
+.js .reproductor .play{display:grid}
+.reproductor .play .boton{width:86px;height:86px;border-radius:50%;background:var(--peach);display:grid;place-items:center;animation:led 2.6s ease-out infinite;transition:transform .2s,background .2s}
+.reproductor .play:hover .boton,.reproductor .play:focus-visible .boton{transform:scale(1.07);background:#EDB48E}
+.reproductor .play svg{width:32px;height:32px;margin-left:6px}
+.reproductor .play .dur{position:absolute;left:22px;bottom:18px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream)}
+.js .reproductor.en-marcha .play{display:none}
+.capitulos{list-style:none;margin:18px 0 0;padding:0;display:none;flex-wrap:wrap;gap:8px}
+.js .capitulos{display:flex}
+.capitulos button{font:inherit;font-size:14px;line-height:1.3;background:none;color:rgba(250,247,242,.82);border:1px solid rgba(250,247,242,.22);border-radius:999px;padding:7px 14px 7px 11px;cursor:pointer;display:flex;gap:9px;align-items:center;text-align:left;transition:border-color .2s,color .2s,background .2s}
+.capitulos button span{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--peach)}
+.capitulos button:hover{border-color:var(--peach);color:var(--cream)}
+.capitulos button[aria-current="true"]{background:var(--peach);border-color:var(--peach);color:var(--deep)}
+.capitulos button[aria-current="true"] span{color:var(--deep)}
+@media(max-width:820px){.video{padding:26px 18px 20px}.video-cab{grid-template-columns:1fr;gap:12px;margin-bottom:20px}.reproductor .play .boton{width:68px;height:68px}.reproductor .play svg{width:26px;height:26px}.reproductor .play .dur{left:14px;bottom:12px;font-size:11px}.js .capitulos{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:16px -18px 0;padding:0 18px 2px;scroll-padding:0 18px}.capitulos::-webkit-scrollbar{display:none}.capitulos li{flex:none}.capitulos button{font-size:13px;white-space:nowrap}}
+/* versión corta (12/2026) */
+.sectores-linea{margin-top:30px;font-size:16.5px;color:var(--s500);max-width:72ch;text-wrap:pretty}
+.sectores-linea b{color:var(--petrol);font-weight:600}
+/* quiénes: los socios en pequeño y la foto de los dos, juntos */
+@media(min-width:841px){.equipo{grid-template-columns:1.1fr .9fr;align-items:center}}
+.socios{grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.socio{flex-direction:row;align-items:center;gap:14px;padding:10px 14px 10px 10px}
+.socio:hover{transform:translateY(-3px)}
+.socio img.foto{width:72px;height:90px;aspect-ratio:auto;border-radius:9px;flex:none}
+.socio .datos{padding:0;min-width:0}
+.socio span{font-size:13.5px;line-height:1.4}
+.juntos{margin:0;position:relative}
+.juntos img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;background:var(--s100)}
+.juntos figcaption{position:absolute;left:14px;bottom:14px;background:rgba(250,247,242,.86);color:var(--petrol);font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;font-weight:500;line-height:1}
+@media(max-width:840px){.juntos img{aspect-ratio:4/3;object-position:50% 32%}.juntos figcaption{bottom:auto;top:14px}}
+@media(max-width:560px){.socios{grid-template-columns:1fr}}
+/* los productos, en tableta y móvil, de lado (como la galería): en vez de uno debajo de otro */
+@media(max-width:960px){.prods{grid-template-columns:none;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 28px;margin:0 -28px;padding:4px 28px 12px;gap:14px;scrollbar-width:none}.prods::-webkit-scrollbar{display:none}.prod{scroll-snap-align:start}.prod:hover{transform:none}}
+@media(min-width:701px) and (max-width:960px){.prods{grid-auto-columns:45%}}
+/* los compromisos, en el móvil, de lado */
+@media(max-width:700px){.prin{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 28px;margin:0 -28px;padding:0 28px 8px;gap:12px;border:0;border-radius:0;background:none;scrollbar-width:none}.prin::-webkit-scrollbar{display:none}.prin article,.prin article:nth-child(odd),.prin article:nth-last-child(2){border:var(--hair);border-radius:14px;background:#fff;scroll-snap-align:start}}
+/* la galería, en el móvil, de lado */
+@media(max-width:700px){.galeria{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 28px;margin:22px -28px 0;padding:0 28px 6px;gap:12px;scrollbar-width:none}.galeria::-webkit-scrollbar{display:none}.galeria figure{scroll-snap-align:start}}
+/* SmartLayer por dentro: sin JavaScript, los módulos en rejilla; con él, la isla los pasa a pestañas */
+.sl{margin-top:24px;background:#fff;border:var(--hair);border-radius:14px;padding:40px 40px 34px;scroll-margin-top:96px}
+.sl-cab{max-width:760px;margin-bottom:28px}.sl-cab h3{font-size:clamp(24px,2.6vw,32px);color:var(--petrol);text-wrap:balance}.sl-cab h3 em{font-style:normal;color:var(--peach-text)}.sl-cab p{margin-top:12px;color:var(--s700);font-size:16.5px;text-wrap:pretty}
+.sl-mods{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.sl-mod img{width:100%;height:auto;border-radius:10px;border:var(--hair);display:block}.sl-txt h4{font-size:18px;color:var(--petrol);margin:14px 0 6px}.sl-txt p{font-size:15px;color:var(--s700)}.sl-txt ul{margin:10px 0 0;padding-left:18px;font-size:14.5px;color:var(--s700)}
+.sl-tambien{margin-top:26px;padding-top:18px;border-top:var(--hair);font-size:15px;color:var(--s700);text-wrap:pretty}.sl-tambien b{color:var(--petrol)}
+.sl-estado{display:inline-flex;align-items:center;gap:7px;margin:14px 0 -6px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#2f6b47}
+.sl-estado::before{content:"";width:7px;height:7px;border-radius:50%;background:#3b8a5c}
+[data-estado="En desarrollo"] .sl-estado{color:#a4572a}
+[data-estado="En desarrollo"] .sl-estado::before{background:#e8a87c}
+.sl-modelos{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
+.sl-modelos span{width:100%;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--peach-text)}
+.sl-modelos b{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--petrol);background:#eef3f5;border:1px solid rgba(15,61,82,.12);border-radius:7px;padding:4px 9px;line-height:1}
+@media(max-width:820px){.sl{padding:26px 18px 22px}.sl-mods{grid-template-columns:1fr}}
+}
+</style>
+<link rel="stylesheet" href="assets/cristal/cristal.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://ridasystems.com/#empresa","name":"RIDA Technology","legalName":"RIDA TECHNOLOGY, S.L.","url":"https://ridasystems.com/","logo":"https://ridasystems.com/img/rida-logo-petrol.png","image":"https://ridasystems.com/img/og-rida.png","description":"Sistemas para negocios que tienen más trabajo que manos: autocontrol sanitario, monitorización con sensores, gestión documental y automatización de procesos.","telephone":"+34615492739","email":"gerencia@ridasystems.com","address":{"@type":"PostalAddress","streetAddress":"Calle Duque de Sesto 30, 1.º A","postalCode":"28009","addressLocality":"Madrid","addressCountry":"ES"},"areaServed":{"@type":"Country","name":"España"},"foundingDate":"2026-08-21","founder":[{"@type":"Person","name":"Marc Casas López"},{"@type":"Person","name":"Gerard Pérez González"}],"vatID":"B93952349","sameAs":[]}
+</script>
+</head>
+<body id="top">
+<a class="saltar" href="#suena">Saltar al contenido</a>
+<div id="prog"></div>
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="RIDA Technology · inicio"><img src="assets/img/d7ed77c4.png" alt="RIDA Technology" width="600" height="300"></a>
+    <button id="menu" aria-label="Menú" aria-expanded="false" aria-controls="lista"><svg viewBox="0 0 24 24"><path class="a" d="M4 6h16"></path><path class="b" d="M4 12h16"></path><path class="c" d="M4 18h16"></path></svg></button>
+    <ul id="lista">
+      <li><a href="#suena">¿Te suena?</a></li>
+      <li><a href="#vemos">Cómo lo hacemos</a></li>
+      <li><a href="#quienes">Quiénes somos</a></li>
+      <li><a href="#que">Qué tenemos</a></li>
+      <li><a href="#precio">Precio</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li class="li-idioma"><span class="idioma"><a href="/" aria-current="page" lang="es">ES</a><a href="/ca/" lang="ca">CA</a></span></li>
+      <li><a class="cta" href="#contacto" data-cristal="petroleo" data-cristal-clases="h-10! px-[18px]! py-0! text-[15.5px]! max-[1000px]:mt-2.5 max-[1000px]:h-12! max-[1000px]:w-full">Hablemos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="rejilla"></div><div class="barrido"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">RIDA Technology · Sistemas para negocios que evolucionan</div>
+      <h1>Tu negocio funciona.<br>Pero hay cosas que aún dependen de que <em>alguien se acuerde.</em></h1>
+      <p class="lead">Nosotros hacemos que no dependan de nadie. Que nadie copie mal un número, que nadie entienda otra cosa, que ningún papel se pierda. Da igual si tienes un obrador, un almacén, un taller o una oficina: tú nos cuentas cómo trabajas y nosotros te enseñamos lo que puede hacerse solo.</p>
+      <div class="acciones">
+        <a class="btn peach" href="#contacto" data-cristal="principal" data-cristal-ola="">Cuéntanos cómo trabajáis <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+        <a class="btn ghost" href="#video" data-cristal="claro" data-cristal-clases="max-h-12!"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"></path></svg>Ver el vídeo · 1:39</a>
+      </div>
+      <div class="nota"><span class="caras"><img src="assets/fotos/cara-marc-96.jpg" srcset="assets/fotos/cara-marc-96.jpg 1x, assets/fotos/cara-marc-192.jpg 2x" alt="" width="38" height="38"><img src="assets/fotos/cara-gerard-96.jpg" srcset="assets/fotos/cara-gerard-96.jpg 1x, assets/fotos/cara-gerard-192.jpg 2x" alt="" width="38" height="38"></span><span>Te atienden <b>Marc o Gerard</b>, los que diseñan e instalan el sistema. Sin comerciales, sin tecnicismos.</span></div>
+    </div>
+    <div>
+      <svg class="esquema" viewBox="0 0 570 420" role="img" aria-label="Esquema: sensores y pantallas en el negocio envían datos a RIDA, que avisa por WhatsApp, llama por teléfono y deja el registro firmado">
+        <g class="anillo"><circle cx="280" cy="210" r="86" fill="none" stroke="rgba(250,247,242,.16)" stroke-dasharray="3 9"></circle></g>
+        <circle cx="160" cy="74" r="14" fill="none" stroke="rgba(232,168,124,.55)" class="ping"></circle>
+        <circle cx="160" cy="74" r="14" fill="none" stroke="rgba(232,168,124,.55)" class="ping ping2"></circle><circle cx="160" cy="74" r="4" fill="#E8A87C"></circle>
+        <path class="cable" d="M160 74 C 215 74 200 176 226 200"></path>
+        <path class="cable" d="M160 330 C 215 330 200 240 226 222"></path>
+        <path class="cable" d="M334 176 C 372 160 380 96 408 90"></path>
+        <path class="cable" d="M340 210 H 408"></path>
+        <path class="cable" d="M334 244 C 372 260 380 324 408 330"></path>
+        <rect class="caja" x="4" y="40" width="156" height="68" rx="10"></rect>
+        <text class="rot" x="20" y="64">CÁMARA · SONDA</text>
+        <text class="dato" x="20" y="90" id="temp">−20,4 °C</text>
+        <rect class="caja" x="4" y="296" width="184" height="68" rx="10"></rect>
+        <text class="rot" x="20" y="320">PANTALLA EN PLANTA</text>
+        <text class="tit" x="20" y="346">Parte firmado</text>
+        <circle cx="172" cy="318" r="4" fill="#3B7A57" class="parpa"></circle>
+        <circle cx="280" cy="210" r="54" fill="rgba(250,247,242,.07)" stroke="rgba(250,247,242,.3)"></circle>
+        <text class="tit" x="280" y="206" text-anchor="middle" font-size="17">RIDA</text>
+        <text class="rot" x="280" y="226" text-anchor="middle">LO HACE SOLO</text>
+        <rect class="caja" x="408" y="60" width="158" height="60" rx="10"></rect>
+        <text class="rot" x="424" y="84">AVISO</text>
+        <text class="tit" x="424" y="105">WhatsApp</text>
+        <rect class="caja" x="408" y="180" width="158" height="60" rx="10"></rect>
+        <text class="rot" x="424" y="204">SI NADIE RESPONDE</text>
+        <text class="tit" x="424" y="225">Llamada</text>
+        <rect class="caja" x="408" y="300" width="158" height="60" rx="10"></rect>
+        <text class="rot" x="424" y="324">CIERRE DE DÍA</text>
+        <text class="tit" x="424" y="345">Informe listo</text>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M160 74 C 215 74 200 176 226 200"></animateMotion></circle>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M160 330 C 215 330 200 240 226 222"></animateMotion></circle>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.2s" begin=".6s" repeatCount="indefinite" path="M334 176 C 372 160 380 96 408 90"></animateMotion></circle>
+        <circle class="viaja" r="3.5"><animateMotion dur="2.2s" begin="1.6s" repeatCount="indefinite" path="M334 244 C 372 260 380 324 408 330"></animateMotion></circle>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="prueba pendiente">
+  <div class="wrap">
+    <div class="logos" aria-label="Clientes"><div class="hueco">[Logo cliente 1]</div><div class="hueco">[Logo cliente 2]</div><div class="hueco">[Logo cliente 3]</div><div class="hueco">[Logo cliente 4]</div></div>
+    <blockquote class="cita-cli" style="margin:0"><p>"Con el trabajo tan desorganizado que tengo, solo puedo irme de vacaciones una semana al año. Necesito que me ayudéis a cambiarlo."</p><small>[NOMBRE] · [EMPRESA]</small></blockquote>
+    <div class="cifras" data-src="datos.json"><div><b data-key="controles">[N]</b><span>controles firmados este mes</span></div><div><b data-key="avisos">[N]</b><span>avisos enviados</span></div><div><b data-key="sensores">[N]</b><span>sensores vigilando ahora</span></div></div>
+  </div>
+</div>
+
+<div class="fila-fija"><div class="wrap" data-cristal-franja="Nada se copia a mano · Avisa solo a quien toca · Listo para el inspector o el auditor · Funciona aunque caiga internet · La documentación, siempre al día"><span>Nada se copia a mano</span><span>Avisa solo a quien toca</span><span>Listo para el inspector o el auditor</span><span>Funciona aunque caiga internet</span><span>La documentación, siempre al día</span></div></div>
+
+<main>
+<section id="suena">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">¿Te suena?</div>
+      <h2>Cosas que pasan en cualquier negocio. <em>Y que no tendrían por qué pasar.</em></h2>
+      <p class="intro">Ninguna es un drama. Pero todas se repiten, todas cuestan dinero y todas dependen de que alguien esté atento ese día.</p>
+    </div>
+    <div class="suena" data-cristal-casos="">
+      <article class="caso rev" data-sector="Alimentación"><span class="sector">Alimentación</span><div class="hoy"><small>Hoy</small>La cámara se paró el sábado por la tarde. Nadie se enteró hasta el lunes.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Con RIDA</span></div><div class="con">Un sensor avisa por <b>WhatsApp al minuto</b> y, si nadie contesta, <b>llama por teléfono</b>.</div></article>
+      <article class="caso rev d1" data-sector="Almacén"><span class="sector">Almacén</span><div class="hoy"><small>Hoy</small>El albarán decía 40 cajas. Llegaron 38. Se apuntó en un papel que ya nadie encuentra.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Con RIDA</span></div><div class="con">Se registra en una pantalla al momento, <b>con la foto del albarán</b>, y la diferencia avisa sola a compras.</div></article>
+      <article class="caso rev d2" data-sector="Oficina"><span class="sector">Oficina</span><div class="hoy"><small>Hoy</small>Cada mañana alguien pasa los partes de papel al Excel. A veces se cuela un número.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Con RIDA</span></div><div class="con">El dato entra <b>una sola vez, donde se produce</b>, y ya está en todos los sitios.</div></article>
+      <article class="caso rev" data-sector="Taller"><span class="sector">Taller</span><div class="hoy"><small>Hoy</small>El coche estaba listo a las 12. Al cliente se le avisó a las 18, cuando alguien se acordó.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Con RIDA</span></div><div class="con">Al marcar la reparación como terminada, <b>el cliente recibe el aviso al instante</b>.</div></article>
+      <article class="caso rev d1" data-sector="Documentos"><span class="sector">Documentos</span><div class="hoy"><small>Hoy</small>¿Dónde está el albarán de aquel pedido de marzo? Media hora buscando entre carpetas y correos.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Con RIDA</span></div><div class="con">Lo preguntas <b>como a un compañero</b> y aparece. Guardado <b>sin que nadie pueda tocarlo</b>.</div></article>
+      <article class="caso rev d2" data-sector="Comercio"><span class="sector">Comercio</span><div class="hoy"><small>Hoy</small>Tienes tres programas que no se hablan entre sí. Y tú de puente, copiando de uno a otro.</div><div class="fl"><svg viewBox="0 0 30 16"><path d="M1 8 H26 M20 2 l7 6 -7 6"></path></svg><span>Con RIDA</span></div><div class="con">Los conectamos <b>sin cambiar ninguno</b>. Tú dejas de ser el puente.</div></article>
+    </div>
+    <p class="sectores-linea rev">Lo mismo en <b>obradores, cárnicas, restaurantes, almacenes, bodegas, talleres, hoteles, oficinas y comercios</b>. Un sistema no se cansa, no interpreta y no se olvida.</p>
+  </div>
+</section>
+
+
+<section id="vemos" class="vemos">
+  <div class="wrap">
+    <div class="dos">
+      <div class="rev">
+        <div class="eyebrow">Cómo lo hacemos</div>
+        <h2>No tienes que saber lo que es posible. <em>Ese es nuestro trabajo.</em></h2>
+        <p class="g" style="margin-top:18px">Somos ingenieros: miramos cómo trabajas y vemos <b>dónde se puede quitar trabajo, riesgo y error</b>. Casi nadie viene pidiendo «un sistema»; vienen con un problema concreto y, al verlos trabajar, aparecen <b>cinco cosas más que podían hacerse solas</b>.</p>
+        <a class="btn peach" href="#contacto" style="margin-top:8px" data-cristal="principal" data-cristal-visita="">Pedir una visita <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+      </div>
+      <div class="pasos" id="pasos" data-cristal-pasos="">
+        <div class="paso rev"><div class="n">01</div><div><b>Vamos a verte</b><span>Vemos cómo se trabaja de verdad: qué se apunta, quién lo hace, dónde se cuela un error.</span></div></div>
+        <div class="paso rev d1"><div class="n">02</div><div><b>Te contamos lo que hemos visto</b><span>En una hoja, sin tecnicismos. Tú decides por dónde empezar.</span></div></div>
+        <div class="paso rev d2"><div class="n">03</div><div><b>Precio claro, cerrado</b><span>Sabes lo que cuesta antes de empezar. Sin sorpresas ni letra pequeña.</span></div></div>
+        <div class="paso rev d3"><div class="n">04</div><div><b>Lo montamos nosotros</b><span>Programas, pantallas, sensores. Lo instalamos sin parar el negocio.</span></div></div>
+        <div class="paso rev d4"><div class="n">05</div><div><b>Nos quedamos al lado</b><span>Por etapas, al ritmo de tu gente. Cuando algo falla, lo arregla quien lo hizo.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quienes">
+  <div class="wrap">
+    <div class="eyebrow rev">Quiénes somos</div>
+    <div class="equipo">
+      <div class="rev">
+        <h2>Dos ingenieros que se conocieron construyendo un coche de carreras.</h2>
+        <p style="margin-top:18px">Marc Casas y Gerard Pérez se conocieron en Formula Student, construyendo un monoplaza con un equipo de la universidad. De ahí sale la forma de trabajar de RIDA: antes de tocar nada, entender el problema, y elegir mirando las tres caras que importan, la técnica, la de ejecución y la económica. <b>La mejor solución casi nunca es la más completa. Es la que encaja.</b></p>
+        <p>Trabajamos con pequeñas y medianas empresas: son las que más lo necesitan y a las que menos se les ofrece. Somos dos, y creceremos solo cuando haga falta para atenderte mejor. Mientras, <b>el que diseña tu sistema es el mismo que lo instala y el que coge el teléfono cuando llamas.</b></p>
+      <div class="socios">
+        <div class="socio"><img class="foto" src="assets/fotos/socio-marc-360.jpg" srcset="assets/fotos/socio-marc-360.jpg 360w, assets/fotos/socio-marc-720.jpg 720w" sizes="(max-width:840px) 50vw, 240px" width="720" height="900" loading="lazy" alt="Marc Casas, socio fundador de RIDA Technology"><div class="datos"><b>Marc Casas</b><span>Socio fundador · desarrollo y sistemas</span><a href="tel:+34675539201">+34 675 539 201</a></div></div>
+        <div class="socio"><img class="foto" src="assets/fotos/socio-gerard-360.jpg" srcset="assets/fotos/socio-gerard-360.jpg 360w, assets/fotos/socio-gerard-720.jpg 720w" sizes="(max-width:840px) 50vw, 240px" width="720" height="900" loading="lazy" alt="Gerard Pérez, socio fundador y administrador único de RIDA Technology"><div class="datos"><b>Gerard Pérez</b><span>Socio fundador y administrador único · producto y desarrollo</span><a href="tel:+34615492739">+34 615 492 739</a></div></div>
+      </div>
+      </div>
+      <figure class="juntos rev d1"><img src="assets/fotos/equipo-portatil-600.jpg" srcset="assets/fotos/equipo-portatil-600.jpg 600w, assets/fotos/equipo-portatil-1000.jpg 1000w" sizes="(max-width:840px) 100vw, 480px" width="1000" height="1250" loading="lazy" alt="Marc Casas y Gerard Pérez trabajando juntos en el portátil, en la oficina"><figcaption>Marc y Gerard, en la oficina</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+
+<section id="que">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Qué tenemos</div>
+      <h2>Dos sistemas funcionando ya en negocios reales <em>y una base en desarrollo continuo para construir lo que haga falta.</em></h2>
+      <p class="intro">APPCC y Monitoring los usan cada día empresas como la tuya; SmartLayer está en desarrollo continuo. Si lo tuyo no encaja en ninguno, lo construimos sobre la misma base.</p>
+    </div>
+    <div class="prods">
+      <article class="prod rev">
+        <div class="visual" data-cristal-visual="appcc">
+          <svg viewBox="0 0 300 184" aria-hidden="true">
+            <g transform="translate(14,5)"><path d="M208 24 C221 32 237 37 256 37 V84 C256 115 237 138 208 151 C179 138 160 115 160 84 V37 C179 37 195 32 208 24 Z" fill="rgba(250,247,242,.08)" stroke="#FAF7F2" stroke-width="2.2" stroke-linejoin="round"></path>
+            <path d="M187 86 l15 16 28 -34" fill="none" stroke="#E8A87C" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="68" stroke-dashoffset="68"><animate attributeName="stroke-dashoffset" from="68" to="0" dur=".9s" begin="1.9s" fill="freeze"></animate></path></g>
+            <g font-family="'IBM Plex Mono',monospace" font-size="9.5" fill="rgba(250,247,242,.62)" letter-spacing="1"><text x="42" y="40">TEMP CÁMARA</text><text x="42" y="64">LIMPIEZA</text><text x="42" y="88">RECEPCIÓN</text><text x="42" y="112">TRAZABILIDAD</text></g>
+            <g fill="none" stroke="#3B7A57" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="14" stroke-dashoffset="14">
+              <path transform="translate(20,32)" d="M0 0 l4 5 7 -9"><animate id="t1" attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="0.3s;t3.end+4s" fill="freeze"></animate></path>
+              <path transform="translate(20,56)" d="M0 0 l4 5 7 -9"><animate attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="t1.end+.35s" fill="freeze"></animate></path>
+              <path transform="translate(20,80)" d="M0 0 l4 5 7 -9"><animate attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="t1.end+.7s" fill="freeze"></animate></path>
+              <path transform="translate(20,104)" d="M0 0 l4 5 7 -9"><animate id="t3" attributeName="stroke-dashoffset" from="14" to="0" dur=".35s" begin="t1.end+1.05s" fill="freeze"></animate></path>
+            </g>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="tag">Funcionando ya</span>
+          <h3 class="con-icono"><img src="assets/img/appcc-icono.png" alt="" width="40" height="40" loading="lazy">RIDA APPCC</h3>
+          <p>El autocontrol sanitario sin papel: una pantalla guía al operario, cada firma va con su PIN y, si algo se sale de lo previsto, Calidad recibe el aviso. Al cerrar, el PDF para el inspector. <a class="enlace-video" href="#video">Míralo funcionando ▸</a></p>
+          <div class="para">Para <b>obradores y empresas alimentarias</b> que llevan el APPCC en papel o en Excel.</div>
+        </div>
+      </article>
+      <article class="prod rev d1">
+        <div class="visual" data-cristal-visual="monitoring">
+          <svg viewBox="0 -14 300 198" aria-hidden="true" id="graf">
+            <g stroke="rgba(250,247,242,.12)" stroke-width="1"><path d="M20 40 H280"></path><path d="M20 84 H280"></path><path d="M20 128 H280"></path></g>
+            <path d="M20 56 H280" stroke="#C9774A" stroke-width="1.2" stroke-dasharray="4 5"></path>
+            <text x="24" y="68" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#E8A87C" letter-spacing="1">LÍMITE −18 °C</text>
+            <path id="linea" fill="none" stroke="#E8A87C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle id="punta" r="4" fill="#FAF7F2"></circle>
+            <g id="alerta" opacity="0"><rect x="20" y="8" width="130" height="26" rx="6" fill="#B0353D"></rect><text x="85" y="25" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#FAF7F2" letter-spacing="1">FUERA DE RANGO</text></g>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="tag">Funcionando ya</span>
+          <h3 class="con-icono"><img src="assets/img/d8698113.png" alt="" width="40" height="40" loading="lazy">RIDA Monitoring</h3>
+          <p>Sensores que vigilan cámaras, depósitos y salas las 24 horas. Si algo se sale de rango avisa por WhatsApp y, si nadie responde, llama. Funciona aunque se caiga internet. En unos depósitos de infusiones, así se vio que el fondo se congelaba antes que la superficie.</p>
+          <div class="para">Para <b>quien no puede permitirse que algo falle</b> un domingo por la noche.</div>
+        </div>
+      </article>
+      <article class="prod rev d2">
+        <div class="visual" data-cristal-visual="smartlayer">
+          <svg viewBox="0 0 300 184" aria-hidden="true" class="sl-vis">
+            <g transform="translate(150,66) scale(.8)">
+              <g class="sl-capa sl-c3" style="animation-delay:0s"><path d="M0 -26 L52 0 L0 26 L-52 0 Z" fill="none" stroke="rgba(250,247,242,.28)" stroke-width="9" stroke-linejoin="round" transform="translate(0,34)"></path></g>
+              <g class="sl-capa sl-c2" style="animation-delay:0s"><path d="M0 -26 L52 0 L0 26 L-52 0 Z" fill="none" stroke="rgba(250,247,242,.55)" stroke-width="9" stroke-linejoin="round" transform="translate(0,12)"></path></g>
+              <g class="sl-capa sl-c1"><path d="M0 -26 L52 0 L0 26 L-52 0 Z" fill="none" stroke="#FAF7F2" stroke-width="9" stroke-linejoin="round" transform="translate(0,-10)"></path></g>
+              <g class="sl-doc"><rect x="-14" y="-90" width="28" height="36" rx="4" fill="#FAF7F2"></rect><path d="M-7 -78 h14 M-7 -70 h14 M-7 -62 h9" stroke="#0F3D52" stroke-width="2.4" stroke-linecap="round"></path></g>
+            </g>
+            <text x="150" y="172" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="9" fill="rgba(250,247,242,.6)" letter-spacing="1.5">LO QUE ENTRA, SE QUEDA TAL CUAL</text>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="tag pronto">En desarrollo continuo</span>
+          <h3 class="con-icono"><img src="assets/img/4963bc7d.png" alt="" width="40" height="40" loading="lazy">SmartLayer</h3>
+          <p>El programa central de la empresa. Empieza por la gestión documental y crece con correo, contabilidad, recursos humanos, distribución y lo que haga falta. Lo encuentras todo preguntando como hablas, con el documento y la página de donde sale. <a class="enlace-video" href="#smartlayer">Míralo por dentro ▸</a></p>
+          <div class="para">Para <b>quien tiene los papeles repartidos</b> entre el despacho, el gestor y una carpeta.</div>
+        </div>
+      </article>
+    </div>
+    <div class="sl rev" id="smartlayer" data-cristal-smartlayer="">
+      <div class="sl-cab">
+        <div class="eyebrow">SmartLayer, por dentro</div>
+        <h3>El programa central de tu empresa. <em>Lo que entra se ordena solo, y lo que vence te avisa.</em></h3>
+        <p>Empieza por la gestión documental: lo que llega por correo o se escanea se archiva con su nombre, en su carpeta. Encima se encienden los módulos que hagan falta (contabilidad, recursos humanos, distribución…), y todos comparten la misma agenda de clientes y proveedores.</p>
+      </div>
+      <div class="sl-mods">
+        <article class="sl-mod" data-corto="Hoy" data-icono="hoy" data-estado="Funcionando" data-nota="Te tocan 15 · lo demás va solo"><img src="assets/smartlayer/hoy.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, pantalla Hoy: lo que le toca a cada persona, con respuestas ya escritas y lo que vence"><div class="sl-txt"><p class="sl-estado">Funcionando</p><h4>Al entrar, lo que te toca</h4><p>La pantalla de inicio de cada persona: una sola lista, por urgencia, con lo que ha llegado, lo que espera una decisión tuya y lo que vence.</p><ul><li>Lo que ha entrado en las últimas horas, ya ordenado y repartido.</li><li>Los documentos por decidir, juntos en una bandeja.</li><li>Lo que vence (un seguro, un contrato, una revisión) avisa antes.</li><li>Cada mañana, el informe de pagos y plazos en tu correo.</li><li>Lo tuyo y lo que nadie lleva, por separado; la campana avisa solo a quien le toca.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Gestión documental" data-icono="archivo" data-estado="Funcionando" data-nota="v1 · actual · nada se pierde"><img src="assets/smartlayer/archivo.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, gestión documental: un contrato abierto con su ficha y su historial de versiones"><div class="sl-txt"><p class="sl-estado">Funcionando</p><h4>Cada papel en su carpeta, y nada se pierde</h4><p>Facturas, contratos, escrituras, seguros, nóminas. Lo que entra, por correo, escaneado o subido a mano, se reconoce, se nombra y se archiva solo, con su ficha.</p><ul><li>Reconoce qué es cada documento, también los escaneados.</li><li>Carpetas con permisos: cada departamento ve lo suyo.</li><li>Un visor para abrirlo todo sin descargar nada.</li><li>Una versión nueva no pisa la anterior, y lo borrado va a la papelera.</li><li>Se trae el archivo antiguo del servidor de la oficina.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Correo" data-icono="correo" data-estado="Funcionando" data-nota="Factura que llega, archivada"><img src="assets/smartlayer/correo.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, el correo: una factura recibida con su adjunto y el botón para responder con el asistente"><div class="sl-txt"><p class="sl-estado">Funcionando</p><h4>El correo, leído y archivado</h4><p>Conecta los buzones de la empresa, de Microsoft 365 o de Google, también los compartidos. Cada adjunto se guarda en su carpeta y la respuesta te espera como borrador.</p><ul><li>La factura que llega por correo pasa sola a Contabilidad.</li><li>Conversaciones como en Gmail, con el correo no deseado aparte.</li><li>Contestas desde el mismo sitio, con ayuda del asistente.</li><li>Mandar correos es un permiso aparte en cada buzón, y viene apagado.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Asistente" data-icono="asistente" data-estado="Funcionando" data-nota="Responde y enseña la página"><img src="assets/smartlayer/asistente.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, el asistente: contesta cuánto se paga de alquiler y enseña la página del contrato de donde lo saca"><div class="sl-txt"><p class="sl-estado">Funcionando</p><h4>Pregúntale como a un compañero</h4><p>«¿Cuánto pagamos por el alquiler de la nave?» Contesta en una frase y te enseña el documento y la página de donde lo saca.</p><ul><li>Suma, cuenta y agrupa facturas y cifras: «¿cuánto llevamos gastado en gasoil este año?».</li><li>Acepta encargos largos («reúneme las facturas de mayo») y deja el resultado en el archivo.</li><li>Solo consulta: no cambia nada por su cuenta.</li><li>Lo tienes a mano en cada pantalla.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Contabilidad" data-icono="contabilidad" data-estado="Funcionando" data-nota="IVA del 4T · listo para tu sí"><img src="assets/smartlayer/impuestos.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, contabilidad: los impuestos del trimestre calculados y listos para presentar, y los ya presentados"><div class="sl-txt"><p class="sl-estado">Funcionando</p><h4>Las facturas revisadas y los impuestos presentados</h4><p>Lee las facturas de compra y de venta y solo te enseña las que no cuadran. Cada impuesto sale calculado casilla a casilla, con el origen de cada cifra, y se presenta a Hacienda con el certificado de la empresa cuando tú das el sí.</p><p class="sl-modelos"><span>Presenta a Hacienda</span> <b>303</b> <b>349</b> <b>115</b> <b>123</b> <b>390</b> <b>347</b> <b>180</b> <b>193</b> <b>202</b> <b>SII</b></p><ul><li>El banco conectado: casa cada cobro y cada pago con su factura y explica lo que no cuadra.</li><li>Prepara el fichero de pagos a proveedores para el banco.</li><li>Diario, mayor, sumas y saldos, libros de IVA, inmovilizado y amortizaciones.</li><li>Trabaja junto a tu programa de contabilidad (a3…): compara los libros y avisa de las diferencias.</li><li>Al cerrar el año, deja preparadas las cuentas anuales y la legalización de los libros.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Recursos humanos" data-icono="rrhh" data-estado="Funcionando" data-nota="La nómina de enero va sola"><img src="assets/smartlayer/rrhh.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, recursos humanos: la nómina del mes, el modelo 111 y un alta en la Seguridad Social"><div class="sl-txt"><p class="sl-estado">Funcionando</p><h4>La plantilla, del contrato a la nómina</h4><p>El expediente de cada persona con su contrato, sus nóminas, su fichaje, sus vacaciones y sus bajas. La nómina se calcula aquí (convenio, IRPF, cotización, embargos) y tú la cierras y la pagas.</p><p class="sl-modelos"><span>Modelos y trámites</span> <b>111</b> <b>190</b> <b>145</b> <b>Contrat@</b> <b>Sistema RED</b></p><ul><li>El contrato sale de la plantilla y del convenio, y se firma por enlace desde el móvil.</li><li>Con Contrat@, el contrato llega al SEPE sin teclearlo otra vez.</li><li>Seguridad Social con el Sistema RED: altas, bajas y la liquidación del mes, que una persona revisa antes de enviar (en implantación).</li><li>Recibos, fichero de transferencias para el banco y los asientos de cada nómina.</li><li>Portal del empleado: cada persona ficha y ve su jornada, sus vacaciones, su nómina y sus papeles.</li><li>Cada trámite con su organismo, su plazo y su estado, con las notificaciones de la DEHú.</li></ul></div></article>
+        <article class="sl-mod" data-corto="Distribuidor" data-icono="distribuidor" data-estado="En desarrollo" data-nota="Plazo en riesgo: avisa a tiempo"><img src="assets/smartlayer/distribuidor.jpg" width="1440" height="900" loading="lazy" alt="SmartLayer, distribuidor: el resumen de ventas y compras con los pedidos que piden atención"><div class="sl-txt"><p class="sl-estado">En desarrollo</p><h4>Para distribuidoras: del correo del cliente al envío</h4><p>Lee los buzones de ventas y de compras, aparta lo personal y reparte lo demás por departamento. Cada correo se une a su pedido o a su oferta con la respuesta preparada, y una persona da siempre el último clic.</p><ul><li>Pedidos de venta, y ofertas y licitaciones por obra.</li><li>Compras a proveedores con sus plazos: avisa de la que no llegará a la fecha prometida al cliente.</li><li>Recepciones y envíos con transportista y seguimiento; el stock lo consulta en tu ERP.</li><li>Catálogo con los códigos y las equivalencias de cada proveedor.</li><li>Ventas, compras, almacén y gerencia: cada uno ve lo suyo.</li><li>Conectado a GO!Manage: las ventas se graban con un clic.</li></ul></div></article>
+      </div>
+      <p class="sl-tambien">Y además: <b>Administración</b>, con las cuentas, los departamentos y el certificado digital de la empresa; <b>las notificaciones</b> de la DEHú y e-NOTUM, que solo se abren cuando alguien lo decide; y <b>una sola agenda</b> de clientes y proveedores para todo. Cada módulo se contrata aparte. Las capturas son de empresas de ejemplo.</p>
+    </div>
+    <div class="video rev" id="video">
+      <div class="rejilla"></div>
+      <div class="video-cab">
+        <div>
+          <div class="eyebrow">RIDA APPCC, en planta</div>
+          <h3>De la orden de producción al informe APPCC, <em>sin un solo papel.</em></h3>
+        </div>
+        <p>Grabado en una planta de zumos que lo usa cada día: la orden se crea en la oficina, llega a la pantalla de planta, cada control queda firmado y el informe sale solo.</p>
+      </div>
+      <div class="reproductor" id="reproductor">
+        <video controls preload="none" playsinline poster="assets/video/rida-appcc-portada-1920.jpg" width="1920" height="1080" aria-label="Vídeo: RIDA APPCC funcionando en una planta de zumos">
+          <source src="assets/video/rida-appcc-1080p.mp4" type="video/mp4">
+        </video>
+        <button class="play" type="button" aria-label="Reproducir el vídeo de RIDA APPCC, 1 minuto y 39 segundos"><span class="boton"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"></path></svg></span><span class="dur">Ver el vídeo · 1:39</span></button>
+      </div>
+      <ol class="capitulos" aria-label="Saltar a una parte del vídeo">
+        <li><button type="button" data-t="3.5" data-corto="Orden"><span>0:03</span>Se crea la orden de producción</button></li>
+        <li><button type="button" data-t="20.5" data-corto="A planta"><span>0:20</span>La orden llega a planta</button></li>
+        <li><button type="button" data-t="25.8" data-corto="Controles"><span>0:26</span>Los controles de cada fase</button></li>
+        <li><button type="button" data-t="33.5" data-corto="Firmado"><span>0:33</span>Cada registro, firmado y trazado</button></li>
+        <li><button type="button" data-t="62.5" data-corto="Cierre"><span>1:02</span>Se cierra la orden</button></li>
+        <li><button type="button" data-t="81.5" data-corto="Oficina"><span>1:21</span>Oficina y Calidad, conectadas</button></li>
+        <li><button type="button" data-t="87.5" data-corto="Informe"><span>1:27</span>El informe APPCC, solo</button></li>
+      </ol>
+    </div>
+    <div class="galeria rev">
+      <figure><img src="assets/fotos/planta-pantalla-700.jpg" srcset="assets/fotos/planta-pantalla-700.jpg 700w, assets/fotos/planta-pantalla-1300.jpg 1300w" sizes="(max-width:700px) 100vw, 380px" width="1300" height="975" loading="lazy" alt="Mano con guante marcando un control en la pantalla de RIDA APPCC en planta"><figcaption><b>En planta.</b> Cada control se marca en la pantalla, con guantes, y queda firmado con el PIN de quien lo hace.</figcaption></figure>
+      <figure><img src="assets/fotos/planta-etiqueta-700.jpg" srcset="assets/fotos/planta-etiqueta-700.jpg 700w, assets/fotos/planta-etiqueta-1300.jpg 1300w" sizes="(max-width:700px) 100vw, 380px" width="1300" height="975" loading="lazy" alt="Operario recogiendo la etiqueta del lote recién impresa junto a la pantalla de APPCC"><figcaption><b>Al cerrar la orden.</b> La etiqueta del lote se imprime desde la misma orden.</figcaption></figure>
+      <figure><img src="assets/fotos/planta-caja-700.jpg" srcset="assets/fotos/planta-caja-700.jpg 700w, assets/fotos/planta-caja-1300.jpg 1300w" sizes="(max-width:700px) 100vw, 380px" width="1300" height="975" loading="lazy" alt="Mano con guante metiendo una botella de zumo verde en su caja"><figcaption><b>Hasta la caja.</b> Lo que sale de planta queda ligado a su orden y a su lote.</figcaption></figure>
+    </div>
+    <div class="medida rev una">
+      <div class="rejilla"></div>
+      <div>
+        <div class="eyebrow" style="color:var(--peach)">Hecho a medida</div>
+        <h3>Se te ocurre algo y <em>nosotros lo hacemos</em>: una app, una pantalla, un aviso, un informe.</h3>
+        <p>Si lo que necesitas no existe, lo construimos sobre nuestra base y lo instalamos nosotros. Y si no se te ocurre nada, para eso venimos a verte.</p>
+      </div>
+      <div>
+        <div class="idea"><span>Una app para tu equipo</span><span>Un botón que lo haga todo</span><span>Un aviso automático</span><span>Un informe que se envía solo</span><span>Una pantalla en planta</span><span>Conectar dos programas</span><span>Lo que se te ocurra</span></div>
+        <a class="btn peach" style="margin-top:20px" href="#contacto" data-cristal="principal" data-cristal-propio="">Cuéntanos tu idea <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Nuestros compromisos</div>
+      <p class="cita">No vendemos magia. <em>Montamos cosas que funcionan el lunes y siguen funcionando en agosto.</em></p>
+    </div>
+    <div class="prin rev" data-cristal-compromisos="">
+      <article data-corto="Tus datos son tuyos"><h3><span>01</span>Tus datos son tuyos.</h3><p>Alojados en la Unión Europea, con copias de seguridad. Nadie más accede a ellos.</p></article>
+      <article data-corto="Si falla, sigues trabajando"><h3><span>02</span>Si nuestro sistema cae, tú sigues trabajando.</h3><p>El ERP sigue siendo el ERP y el correo, el correo. Quitamos trabajo, no añadimos dependencia.</p></article>
+      <article data-corto="Trato humano"><h3><span>03</span>Trato humano, de principio a fin.</h3><p>Hablas con quien diseña el sistema, lo instala y lo mantiene. Cuando algo falla, lo arregla quien lo hizo.</p></article>
+      <article data-corto="La normativa, por delante"><h3><span>04</span>La normativa, por delante.</h3><p>Sanidad, protección de datos y ciberseguridad desde el diseño. Registros que no se pueden alterar, pensados para el día que venga un inspector.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="precio" class="precio">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Cuánto cuesta</div>
+      <h2>Precio cerrado tras la primera visita. <em>Sin sorpresas después.</em></h2>
+      <p class="intro">La visita es gratis y sin compromiso. Después te damos un precio cerrado por escrito, con todo incluido. No hace falta una gran inversión para empezar: se arranca por lo que más falta hace y se amplía cuando quieras.</p>
+    </div>
+    <div class="claves rev"><span>Primera visita gratis</span><span>Sin permanencia</span><span>Instalación incluida</span><span>Precio por escrito antes de empezar</span></div>
+    <div class="precio-cta rev"><a class="btn peach" href="#contacto" data-cristal="principal" data-cristal-visita="">Pide la primera visita <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a></div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Preguntas que se hacen y no dicen</div>
+      <h2>Lo que nos preguntan cuando ya hay confianza. <em>Mejor contestarlo antes.</em></h2>
+    </div>
+    <div class="acordeon rev" data-cristal-preguntas="">
+      <details><summary>¿Y si no entiendo de ordenadores?</summary><div class="r">Mejor. Una pantalla, botones grandes y lo justo. <b>Si hace falta un manual, lo hemos hecho mal.</b></div></details>
+      <details><summary>¿Cuánto tarda la puesta en marcha?</summary><div class="r"><b>Lo primero funciona en semanas, no en meses.</b> Empezamos por lo que más falta hace y ampliamos por etapas, sin parar el negocio.</div></details>
+      <details><summary>¿Qué pasa si algo se rompe?</summary><div class="r">Nos llamas y lo arregla <b>quien lo hizo</b>. Y si nuestro sistema cae, tú sigues trabajando con tus programas de siempre.</div></details>
+      <details><summary>¿Puedo dejarlo cuando quiera?</summary><div class="r">Sí. <b>Sin permanencia.</b> Tus datos son tuyos y te los llevas en Excel o PDF.</div></details>
+      <details><summary>¿Tengo que cambiar los programas que ya uso?</summary><div class="r">No. <b>Nos conectamos a lo que ya tienes</b>: tu programa de gestión, tu correo, tu Excel.</div></details>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contacto una">
+  <div class="rejilla"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Contacto</div>
+      <h2>Cuéntanos cómo trabajáis. <em style="color:var(--peach)">Nosotros te decimos qué puede hacerse solo.</em></h2>
+      <p class="intro">No hace falta que sepas qué quieres: <b>nos lo cuentas como se lo contarías a un amigo</b> y nosotros vamos a verlo. Quien te contesta es quien va a diseñar e instalar el sistema.</p>
+      <div class="vias">
+        <a class="btn wa" data-cristal="whatsapp" data-cristal-clases="via-wa w-full! justify-start!" data-cristal-etiqueta="flex flex-1 items-center gap-2.5" href="https://wa.me/34615492739?text=Hola%2C%20quiero%20que%20ve%C3%A1is%20c%C3%B3mo%20trabajamos" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.8.5a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"></path></svg>Escríbenos por WhatsApp<small>Gerard</small></a>
+        <div class="tels">
+          <a class="btn tel" data-cristal="claro" data-cristal-clases="via-tel h-auto! min-h-[64px] py-3.5! px-[18px]! w-full! justify-start!" data-cristal-etiqueta="flex flex-col items-start gap-0.5" href="tel:+34675539201"><small>Llama a Marc Casas</small><span>+34 675 539 201</span></a>
+          <a class="btn tel" data-cristal="claro" data-cristal-clases="via-tel h-auto! min-h-[64px] py-3.5! px-[18px]! w-full! justify-start!" data-cristal-etiqueta="flex flex-col items-start gap-0.5" href="tel:+34615492739"><small>Llama a Gerard Pérez</small><span>+34 615 492 739</span></a>
+        </div>
+        <p class="correo">O por correo: <a href="mailto:gerencia@ridasystems.com">gerencia@ridasystems.com</a> · Trabajamos en toda España · Primera visita sin compromiso</p>
+      </div>
+    </div>
+    <!-- FORMULARIO: cambiar https://ridasystems.com/api/contacto por la URL del receptor propio de RIDA (POST; campos: nombre, telefono, mensaje, privacidad, _gotcha). Mientras tenga corchetes, el formulario se oculta solo y el contacto pasa a una columna. -->
+    <form class="form pendiente" id="form" data-cristal-formulario="" action="https://ridasystems.com/api/contacto" method="POST" data-action="https://ridasystems.com/api/contacto">
+      <h3>¿Prefieres que te llamemos nosotros?</h3>
+      <p class="sub">Déjanos tu teléfono y una frase. Te llamamos en el día.</p>
+      <label for="f-nombre">Nombre</label>
+      <input id="f-nombre" name="nombre" type="text" autocomplete="name" required="" placeholder="Tu nombre">
+      <label for="f-tel">Teléfono</label>
+      <input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="6xx xxx xxx">
+      <label for="f-msg">Cuéntanos cómo trabajáis</label>
+      <textarea id="f-msg" name="mensaje" placeholder="Ej.: tenemos dos cámaras y llevamos los registros en papel…"></textarea>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <label class="priv"><input type="checkbox" name="privacidad" required=""><span>He leído la información de privacidad. Usaremos tus datos solo para responderte. Responsable: RIDA Technology, S.L. Puedes pedir su borrado en el mismo correo.</span></label>
+      <button class="btn peach" type="submit" data-cristal="principal" data-cristal-clases="w-full!">Enviar el mensaje <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></button>
+      <div class="ok" role="status">Recibido. Te llamamos hoy mismo.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img class="logo-pie" src="assets/img/d7ed77c4.png" alt="RIDA Technology" width="120" height="56">
+      <b>RIDA TECHNOLOGY, S.L.</b><br>
+      <span class="mono">NIF B93952349</span> · Domicilio social: Calle Duque de Sesto 30, 1.º A · 28009 Madrid<br>
+      Inscrita en el Registro Mercantil de Madrid, hoja M-895751<br>
+      <a href="mailto:gerencia@ridasystems.com">gerencia@ridasystems.com</a> · <a href="tel:+34615492739">+34 615 492 739</a>
+    </div>
+    <div>
+      <b>Aviso legal y privacidad</b><br>
+      Esta web es informativa. No usa cookies, ni analítica, ni ningún rastreador: no recogemos ningún dato de quien la visita. Si nos escribes o rellenas el formulario, tus datos se usan solo para responderte (responsable: RIDA TECHNOLOGY, S.L.; puedes pedir su borrado en gerencia@ridasystems.com). Si nos escribes por WhatsApp, aplican además las condiciones de WhatsApp.<br>
+      © 2026 RIDA Technology, S.L.
+    </div>
+  </div>
+</footer>
+
+<a id="wa-flot" data-cristal="whatsapp" data-cristal-clases="fixed! right-[12px] bottom-[14px] z-[25] size-[52px]! p-0! min-[821px]:hidden! [&_svg]:size-[27px]! shadow-[0_12px_30px_-10px_rgba(0,0,0,.4)]" href="https://wa.me/34615492739?text=Hola%2C%20quiero%20que%20ve%C3%A1is%20c%C3%B3mo%20trabajamos" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.6 2.8.5a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"></path></svg></a>
+
+<script src="assets/js/c908d435.js" defer=""></script>
+<script src="assets/js/video.js" defer=""></script>
+<script src="assets/cristal/cristal.js" defer=""></script>
+
+
+</body></html>
