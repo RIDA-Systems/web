@@ -767,8 +767,8 @@ setTimeout(function () { document.documentElement.classList.remove('cristal-espe
         <p class="correo">O por correo: <a href="mailto:gerencia@ridasystems.com">gerencia@ridasystems.com</a> · Trabajamos en toda España · Primera visita sin compromiso</p>
       </div>
     </div>
-    <!-- FORMULARIO: cambiar https://ridasystems.com/api/contacto por la URL del receptor propio de RIDA (POST; campos: nombre, telefono, mensaje, privacidad, _gotcha). Mientras tenga corchetes, el formulario se oculta solo y el contacto pasa a una columna. -->
-    <form class="form pendiente" id="form" data-cristal-formulario="" action="https://ridasystems.com/api/contacto" method="POST" data-action="https://ridasystems.com/api/contacto">
+    <!-- FORMULARIO: cambiar [ENDPOINT_FORMULARIO] (en action y data-action) por la URL del receptor propio de RIDA (POST; campos: nombre, telefono, mensaje, privacidad, _gotcha). Mientras tenga corchetes, el formulario se oculta solo y el contacto pasa a una columna. Oculto desde el 11-12-2026: apuntaba a https://ridasystems.com/api/contacto, que no existe (la web está en GitHub Pages y no recibe nada), y los mensajes se perdían. -->
+    <form class="form pendiente" id="form" data-cristal-formulario="" action="[ENDPOINT_FORMULARIO]" method="POST" data-action="[ENDPOINT_FORMULARIO]">
       <h3>¿Prefieres que te llamemos nosotros?</h3>
       <p class="sub">Déjanos tu teléfono y una frase. Te llamamos en el día.</p>
       <label for="f-nombre">Nombre</label>
