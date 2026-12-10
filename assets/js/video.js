@@ -21,6 +21,13 @@
   play.addEventListener('click',()=>arranca());
   // Los botones de capítulo de la página (si el cristal los cambia por los suyos, estos ya no están).
   document.querySelectorAll('.capitulos button').forEach(b=>b.addEventListener('click',()=>arranca(parseFloat(b.dataset.t))));
+  // Si se baja (o se sube) y el vídeo sale de la pantalla (se ve menos de una cuarta parte), se para: que no siga
+  // sonando sin verse.
+  // (En pantalla completa no: ahí el vídeo es toda la pantalla.)
+  if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{
+    if(e.intersectionRatio>=.25||v.paused||document.fullscreenElement||v.webkitDisplayingFullscreen)return;
+    v.pause();
+  },{threshold:.25}).observe(v);
   v.addEventListener('timeupdate',()=>{
     let a=-1;tiempos.forEach((t,i)=>{if(v.currentTime>=t-.3)a=i});
     if(a===ridaVideo.capitulo)return;
