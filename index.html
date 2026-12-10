@@ -24,9 +24,6 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/img/4dd5018d.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/1d92d362.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/d214ff77.png">
-<link rel="alternate" hreflang="es" href="https://ridasystems.com/">
-<link rel="alternate" hreflang="ca" href="https://ridasystems.com/ca/">
-<link rel="alternate" hreflang="x-default" href="https://ridasystems.com/">
 <style>@font-face{font-family:'Switzer';src:url("assets/fonts/5783003f.woff2") format('woff2');font-weight:300;font-style:normal;font-display:swap}
 @font-face{font-family:'Switzer';src:url("assets/fonts/3b46ffa6.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Switzer';src:url("assets/fonts/2f6420c3.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap}
@@ -76,15 +73,11 @@ nav ul a:hover::after{transform:scaleX(1)}
 nav ul .cta{background:var(--petrol);color:var(--cream);padding:10px 16px;border-radius:8px}
 nav ul .cta::after,nav ul a[data-glass-host]::after{display:none}
 nav ul .cta:hover{background:var(--soft);color:var(--cream)}
-.idioma{display:flex;gap:2px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;border:var(--hair);border-radius:6px;padding:2px}
-.idioma a{padding:4px 8px;border-radius:4px;color:var(--s500)}
-.idioma a::after{display:none}
-.idioma a[aria-current]{background:var(--petrol);color:var(--cream)}
 #menu{display:none;background:none;border:1px solid rgba(15,61,82,.2);border-radius:8px;width:46px;height:46px;padding:0;cursor:pointer;color:var(--petrol);place-items:center}
 #menu svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
 #menu svg path{transition:transform .25s,opacity .2s;transform-origin:center}
 nav.abierto #menu .a{transform:translateY(6px) rotate(45deg)}nav.abierto #menu .b{opacity:0}nav.abierto #menu .c{transform:translateY(-6px) rotate(-45deg)}
-@media(max-width:1000px){nav .wrap{height:66px}.logo img{height:42px}#menu{display:grid}nav ul{position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;gap:0;background:var(--cream);border-bottom:var(--hair);padding:6px 28px 14px;font-size:17px;display:none;box-shadow:0 20px 40px -24px rgba(15,61,82,.35)}nav.abierto ul{display:flex}nav ul li{border-top:var(--hair)}nav ul a{display:block;padding:15px 0}nav ul a::after{display:none}nav ul .cta{margin-top:10px;text-align:center;padding:14px 16px}nav ul li.li-idioma{display:flex;justify-content:flex-start;padding:12px 0}.idioma a{padding:6px 12px}}
+@media(max-width:1000px){nav .wrap{height:66px}.logo img{height:42px}#menu{display:grid}nav ul{position:absolute;left:0;right:0;top:66px;flex-direction:column;align-items:stretch;gap:0;background:var(--cream);border-bottom:var(--hair);padding:6px 28px 14px;font-size:17px;display:none;box-shadow:0 20px 40px -24px rgba(15,61,82,.35)}nav.abierto ul{display:flex}nav ul li{border-top:var(--hair)}nav ul a{display:block;padding:15px 0}nav ul a::after{display:none}nav ul .cta{margin-top:10px;text-align:center;padding:14px 16px}}
 /* hero */
 .hero{background:var(--petrol);color:var(--cream);padding:84px 0 70px;position:relative;overflow:hidden}
 .rejilla{position:absolute;inset:0;background-image:linear-gradient(rgba(250,247,242,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(250,247,242,.055) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(110% 80% at 70% 20%,#000 30%,transparent 78%);mask-image:radial-gradient(110% 80% at 70% 20%,#000 30%,transparent 78%);pointer-events:none}
@@ -452,7 +445,6 @@ setTimeout(function () { document.documentElement.classList.remove('cristal-espe
       <li><a href="#que">Qué tenemos</a></li>
       <li><a href="#precio">Precio</a></li>
       <li><a href="#faq">Preguntas</a></li>
-      <li class="li-idioma"><span class="idioma"><a href="/" aria-current="page" lang="es">ES</a><a href="/ca/" lang="ca">CA</a></span></li>
       <li><a class="cta" href="#contacto" data-cristal="petroleo" data-cristal-clases="h-10! px-[18px]! py-0! text-[15.5px]! max-[1000px]:mt-2.5 max-[1000px]:h-12! max-[1000px]:w-full">Hablemos</a></li>
     </ul>
   </div>
